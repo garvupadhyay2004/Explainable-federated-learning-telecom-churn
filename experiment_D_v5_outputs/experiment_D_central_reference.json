@@ -1,0 +1,13 @@
+{
+  "central_objective": 0.4831138533917808,
+  "central_gradient_l2_norm": 5.7620579955342e-08,
+  "central_validation_log_loss": 0.4824954689235911,
+  "central_validation_roc_auc": 0.8478785969334173,
+  "central_n_iter": 124,
+  "central_hit_max_iter_limit": false,
+  "central_c": 0.22187708009762594,
+  "l2_strength": 0.001,
+  "learning_rate": 0.08,
+  "central_convergence_warning": false,
+  "central_reference_accepted": true
+}

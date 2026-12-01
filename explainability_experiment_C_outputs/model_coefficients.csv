@@ -1,0 +1,946 @@
+model,alpha,seed,feature,coefficient
+Centralized Logistic Regression,,42,num__SeniorCitizen,0.05272593303368506
+Centralized Logistic Regression,,42,num__tenure,-1.0262541927170394
+Centralized Logistic Regression,,42,num__MonthlyCharges,-0.00029477519792965156
+Centralized Logistic Regression,,42,num__TotalCharges,0.355135279984296
+Centralized Logistic Regression,,42,cat__gender_Female,0.01682709599201332
+Centralized Logistic Regression,,42,cat__gender_Male,-0.020078598257177088
+Centralized Logistic Regression,,42,cat__Partner_No,-0.005139347351959682
+Centralized Logistic Regression,,42,cat__Partner_Yes,0.0018878450868056924
+Centralized Logistic Regression,,42,cat__Dependents_No,0.12742301581963963
+Centralized Logistic Regression,,42,cat__Dependents_Yes,-0.1306745180847941
+Centralized Logistic Regression,,42,cat__PhoneService_No,0.1085861821458041
+Centralized Logistic Regression,,42,cat__PhoneService_Yes,-0.11183768441096581
+Centralized Logistic Regression,,42,cat__MultipleLines_No,-0.19589389577351116
+Centralized Logistic Regression,,42,cat__MultipleLines_No phone service,0.1085861821458041
+Centralized Logistic Regression,,42,cat__MultipleLines_Yes,0.08405621136254712
+Centralized Logistic Regression,,42,cat__InternetService_DSL,-0.36352747349780257
+Centralized Logistic Regression,,42,cat__InternetService_Fiber optic,0.45541579991257825
+Centralized Logistic Regression,,42,cat__InternetService_No,-0.0951398286799321
+Centralized Logistic Regression,,42,cat__OnlineSecurity_No,0.24525267058998915
+Centralized Logistic Regression,,42,cat__OnlineSecurity_No internet service,-0.0951398286799321
+Centralized Logistic Regression,,42,cat__OnlineSecurity_Yes,-0.1533643441752117
+Centralized Logistic Regression,,42,cat__OnlineBackup_No,0.12316472647093216
+Centralized Logistic Regression,,42,cat__OnlineBackup_No internet service,-0.0951398286799321
+Centralized Logistic Regression,,42,cat__OnlineBackup_Yes,-0.0312764000561582
+Centralized Logistic Regression,,42,cat__DeviceProtection_No,0.07624848017462993
+Centralized Logistic Regression,,42,cat__DeviceProtection_No internet service,-0.0951398286799321
+Centralized Logistic Regression,,42,cat__DeviceProtection_Yes,0.015639846240141687
+Centralized Logistic Regression,,42,cat__TechSupport_No,0.23277633752287086
+Centralized Logistic Regression,,42,cat__TechSupport_No internet service,-0.0951398286799321
+Centralized Logistic Regression,,42,cat__TechSupport_Yes,-0.1408880111080958
+Centralized Logistic Regression,,42,cat__StreamingTV_No,-0.08164538558399714
+Centralized Logistic Regression,,42,cat__StreamingTV_No internet service,-0.0951398286799321
+Centralized Logistic Regression,,42,cat__StreamingTV_Yes,0.1735337119987635
+Centralized Logistic Regression,,42,cat__StreamingMovies_No,-0.07268935044661676
+Centralized Logistic Regression,,42,cat__StreamingMovies_No internet service,-0.0951398286799321
+Centralized Logistic Regression,,42,cat__StreamingMovies_Yes,0.16457767686139665
+Centralized Logistic Regression,,42,cat__Contract_Month-to-month,0.758359785353966
+Centralized Logistic Regression,,42,cat__Contract_One year,0.002208368905640775
+Centralized Logistic Regression,,42,cat__Contract_Two year,-0.7638196565247717
+Centralized Logistic Regression,,42,cat__PaperlessBilling_No,-0.12571271507709575
+Centralized Logistic Regression,,42,cat__PaperlessBilling_Yes,0.12246121281192202
+Centralized Logistic Regression,,42,cat__PaymentMethod_Bank transfer (automatic),-0.0958684312559861
+Centralized Logistic Regression,,42,cat__PaymentMethod_Credit card (automatic),-0.09119118281952461
+Centralized Logistic Regression,,42,cat__PaymentMethod_Electronic check,0.2250124156117962
+Centralized Logistic Regression,,42,cat__PaymentMethod_Mailed check,-0.041204303801438684
+FedAvg Equal-size Dirichlet,10.0,42,num__SeniorCitizen,0.10514617269360632
+FedAvg Equal-size Dirichlet,10.0,42,num__tenure,-0.3033371581399477
+FedAvg Equal-size Dirichlet,10.0,42,num__MonthlyCharges,0.17899726278643568
+FedAvg Equal-size Dirichlet,10.0,42,num__TotalCharges,-0.1650840959471759
+FedAvg Equal-size Dirichlet,10.0,42,cat__gender_Female,-0.026707161583050865
+FedAvg Equal-size Dirichlet,10.0,42,cat__gender_Male,-0.03543736466370296
+FedAvg Equal-size Dirichlet,10.0,42,cat__Partner_No,0.025571647523414957
+FedAvg Equal-size Dirichlet,10.0,42,cat__Partner_Yes,-0.08771617377016873
+FedAvg Equal-size Dirichlet,10.0,42,cat__Dependents_No,0.02607882074629235
+FedAvg Equal-size Dirichlet,10.0,42,cat__Dependents_Yes,-0.08822334699304617
+FedAvg Equal-size Dirichlet,10.0,42,cat__PhoneService_No,-0.010487502856336992
+FedAvg Equal-size Dirichlet,10.0,42,cat__PhoneService_Yes,-0.051657023390416806
+FedAvg Equal-size Dirichlet,10.0,42,cat__MultipleLines_No,-0.054847796503663476
+FedAvg Equal-size Dirichlet,10.0,42,cat__MultipleLines_No phone service,-0.010487502856336992
+FedAvg Equal-size Dirichlet,10.0,42,cat__MultipleLines_Yes,0.0031907731132466686
+FedAvg Equal-size Dirichlet,10.0,42,cat__InternetService_DSL,-0.09931547867398625
+FedAvg Equal-size Dirichlet,10.0,42,cat__InternetService_Fiber optic,0.12165315850439849
+FedAvg Equal-size Dirichlet,10.0,42,cat__InternetService_No,-0.08448220607716607
+FedAvg Equal-size Dirichlet,10.0,42,cat__OnlineSecurity_No,0.12012519069634177
+FedAvg Equal-size Dirichlet,10.0,42,cat__OnlineSecurity_No internet service,-0.08448220607716607
+FedAvg Equal-size Dirichlet,10.0,42,cat__OnlineSecurity_Yes,-0.09778751086592953
+FedAvg Equal-size Dirichlet,10.0,42,cat__OnlineBackup_No,0.08124203044658744
+FedAvg Equal-size Dirichlet,10.0,42,cat__OnlineBackup_No internet service,-0.08448220607716607
+FedAvg Equal-size Dirichlet,10.0,42,cat__OnlineBackup_Yes,-0.058904350616175195
+FedAvg Equal-size Dirichlet,10.0,42,cat__DeviceProtection_No,0.06760558609862108
+FedAvg Equal-size Dirichlet,10.0,42,cat__DeviceProtection_No internet service,-0.08448220607716607
+FedAvg Equal-size Dirichlet,10.0,42,cat__DeviceProtection_Yes,-0.04526790626820882
+FedAvg Equal-size Dirichlet,10.0,42,cat__TechSupport_No,0.1162130512075018
+FedAvg Equal-size Dirichlet,10.0,42,cat__TechSupport_No internet service,-0.08448220607716607
+FedAvg Equal-size Dirichlet,10.0,42,cat__TechSupport_Yes,-0.09387537137708954
+FedAvg Equal-size Dirichlet,10.0,42,cat__StreamingTV_No,0.00679615559917893
+FedAvg Equal-size Dirichlet,10.0,42,cat__StreamingTV_No internet service,-0.08448220607716607
+FedAvg Equal-size Dirichlet,10.0,42,cat__StreamingTV_Yes,0.015541524231233346
+FedAvg Equal-size Dirichlet,10.0,42,cat__StreamingMovies_No,0.008930770789448131
+FedAvg Equal-size Dirichlet,10.0,42,cat__StreamingMovies_No internet service,-0.08448220607716607
+FedAvg Equal-size Dirichlet,10.0,42,cat__StreamingMovies_Yes,0.013406909040964138
+FedAvg Equal-size Dirichlet,10.0,42,cat__Contract_Month-to-month,0.156045930755825
+FedAvg Equal-size Dirichlet,10.0,42,cat__Contract_One year,-0.08105262017471886
+FedAvg Equal-size Dirichlet,10.0,42,cat__Contract_Two year,-0.13713783682786
+FedAvg Equal-size Dirichlet,10.0,42,cat__PaperlessBilling_No,-0.10723851665916893
+FedAvg Equal-size Dirichlet,10.0,42,cat__PaperlessBilling_Yes,0.04509399041241511
+FedAvg Equal-size Dirichlet,10.0,42,cat__PaymentMethod_Bank transfer (automatic),-0.0582279765924835
+FedAvg Equal-size Dirichlet,10.0,42,cat__PaymentMethod_Credit card (automatic),-0.0644090398305473
+FedAvg Equal-size Dirichlet,10.0,42,cat__PaymentMethod_Electronic check,0.10776025593212323
+FedAvg Equal-size Dirichlet,10.0,42,cat__PaymentMethod_Mailed check,-0.047267765755846215
+FedAvg Equal-size Dirichlet,10.0,43,num__SeniorCitizen,0.10522398356712306
+FedAvg Equal-size Dirichlet,10.0,43,num__tenure,-0.3032004531995056
+FedAvg Equal-size Dirichlet,10.0,43,num__MonthlyCharges,0.1799074302065159
+FedAvg Equal-size Dirichlet,10.0,43,num__TotalCharges,-0.1652632674874318
+FedAvg Equal-size Dirichlet,10.0,43,cat__gender_Female,-0.02537848558380755
+FedAvg Equal-size Dirichlet,10.0,43,cat__gender_Male,-0.036918473722901676
+FedAvg Equal-size Dirichlet,10.0,43,cat__Partner_No,0.02522901257615991
+FedAvg Equal-size Dirichlet,10.0,43,cat__Partner_Yes,-0.08752597188286916
+FedAvg Equal-size Dirichlet,10.0,43,cat__Dependents_No,0.025361893500872756
+FedAvg Equal-size Dirichlet,10.0,43,cat__Dependents_Yes,-0.08765885280758201
+FedAvg Equal-size Dirichlet,10.0,43,cat__PhoneService_No,-0.010364355107425494
+FedAvg Equal-size Dirichlet,10.0,43,cat__PhoneService_Yes,-0.05193260419928371
+FedAvg Equal-size Dirichlet,10.0,43,cat__MultipleLines_No,-0.054961938231502375
+FedAvg Equal-size Dirichlet,10.0,43,cat__MultipleLines_No phone service,-0.010364355107425494
+FedAvg Equal-size Dirichlet,10.0,43,cat__MultipleLines_Yes,0.003029334032218667
+FedAvg Equal-size Dirichlet,10.0,43,cat__InternetService_DSL,-0.09883827068806293
+FedAvg Equal-size Dirichlet,10.0,43,cat__InternetService_Fiber optic,0.12183413733453587
+FedAvg Equal-size Dirichlet,10.0,43,cat__InternetService_No,-0.08529282595318215
+FedAvg Equal-size Dirichlet,10.0,43,cat__OnlineSecurity_No,0.12177653691683937
+FedAvg Equal-size Dirichlet,10.0,43,cat__OnlineSecurity_No internet service,-0.08529282595318215
+FedAvg Equal-size Dirichlet,10.0,43,cat__OnlineSecurity_Yes,-0.0987806702703664
+FedAvg Equal-size Dirichlet,10.0,43,cat__OnlineBackup_No,0.08220066801201917
+FedAvg Equal-size Dirichlet,10.0,43,cat__OnlineBackup_No internet service,-0.08529282595318215
+FedAvg Equal-size Dirichlet,10.0,43,cat__OnlineBackup_Yes,-0.05920480136554621
+FedAvg Equal-size Dirichlet,10.0,43,cat__DeviceProtection_No,0.06876352579913764
+FedAvg Equal-size Dirichlet,10.0,43,cat__DeviceProtection_No internet service,-0.08529282595318215
+FedAvg Equal-size Dirichlet,10.0,43,cat__DeviceProtection_Yes,-0.04576765915266466
+FedAvg Equal-size Dirichlet,10.0,43,cat__TechSupport_No,0.11672275757269501
+FedAvg Equal-size Dirichlet,10.0,43,cat__TechSupport_No internet service,-0.08529282595318215
+FedAvg Equal-size Dirichlet,10.0,43,cat__TechSupport_Yes,-0.09372689092622201
+FedAvg Equal-size Dirichlet,10.0,43,cat__StreamingTV_No,0.006528460076313096
+FedAvg Equal-size Dirichlet,10.0,43,cat__StreamingTV_No internet service,-0.08529282595318215
+FedAvg Equal-size Dirichlet,10.0,43,cat__StreamingTV_Yes,0.016467406570159864
+FedAvg Equal-size Dirichlet,10.0,43,cat__StreamingMovies_No,0.009401558604823704
+FedAvg Equal-size Dirichlet,10.0,43,cat__StreamingMovies_No internet service,-0.08529282595318215
+FedAvg Equal-size Dirichlet,10.0,43,cat__StreamingMovies_Yes,0.013594308041649255
+FedAvg Equal-size Dirichlet,10.0,43,cat__Contract_Month-to-month,0.15614647281228095
+FedAvg Equal-size Dirichlet,10.0,43,cat__Contract_One year,-0.08125626671796064
+FedAvg Equal-size Dirichlet,10.0,43,cat__Contract_Two year,-0.13718716540102965
+FedAvg Equal-size Dirichlet,10.0,43,cat__PaperlessBilling_No,-0.10774078554791536
+FedAvg Equal-size Dirichlet,10.0,43,cat__PaperlessBilling_Yes,0.04544382624120611
+FedAvg Equal-size Dirichlet,10.0,43,cat__PaymentMethod_Bank transfer (automatic),-0.05855383772767945
+FedAvg Equal-size Dirichlet,10.0,43,cat__PaymentMethod_Credit card (automatic),-0.06444181905850525
+FedAvg Equal-size Dirichlet,10.0,43,cat__PaymentMethod_Electronic check,0.10824348809517023
+FedAvg Equal-size Dirichlet,10.0,43,cat__PaymentMethod_Mailed check,-0.04754479061569472
+FedAvg Equal-size Dirichlet,10.0,44,num__SeniorCitizen,0.10628809450622384
+FedAvg Equal-size Dirichlet,10.0,44,num__tenure,-0.30615039803314226
+FedAvg Equal-size Dirichlet,10.0,44,num__MonthlyCharges,0.18090204077656158
+FedAvg Equal-size Dirichlet,10.0,44,num__TotalCharges,-0.16689707386855643
+FedAvg Equal-size Dirichlet,10.0,44,cat__gender_Female,-0.026011730923135235
+FedAvg Equal-size Dirichlet,10.0,44,cat__gender_Male,-0.03657047160318552
+FedAvg Equal-size Dirichlet,10.0,44,cat__Partner_No,0.02549737677564981
+FedAvg Equal-size Dirichlet,10.0,44,cat__Partner_Yes,-0.08807957930197055
+FedAvg Equal-size Dirichlet,10.0,44,cat__Dependents_No,0.025741863088991384
+FedAvg Equal-size Dirichlet,10.0,44,cat__Dependents_Yes,-0.08832406561531214
+FedAvg Equal-size Dirichlet,10.0,44,cat__PhoneService_No,-0.010088034710133057
+FedAvg Equal-size Dirichlet,10.0,44,cat__PhoneService_Yes,-0.05249416781618769
+FedAvg Equal-size Dirichlet,10.0,44,cat__MultipleLines_No,-0.05618275524993227
+FedAvg Equal-size Dirichlet,10.0,44,cat__MultipleLines_No phone service,-0.010088034710133057
+FedAvg Equal-size Dirichlet,10.0,44,cat__MultipleLines_Yes,0.003688587433744589
+FedAvg Equal-size Dirichlet,10.0,44,cat__InternetService_DSL,-0.09998177835431156
+FedAvg Equal-size Dirichlet,10.0,44,cat__InternetService_Fiber optic,0.12305410886871929
+FedAvg Equal-size Dirichlet,10.0,44,cat__InternetService_No,-0.08565453304072855
+FedAvg Equal-size Dirichlet,10.0,44,cat__OnlineSecurity_No,0.1222013847477419
+FedAvg Equal-size Dirichlet,10.0,44,cat__OnlineSecurity_No internet service,-0.08565453304072855
+FedAvg Equal-size Dirichlet,10.0,44,cat__OnlineSecurity_Yes,-0.09912905423333411
+FedAvg Equal-size Dirichlet,10.0,44,cat__OnlineBackup_No,0.08273284426606321
+FedAvg Equal-size Dirichlet,10.0,44,cat__OnlineBackup_No internet service,-0.08565453304072855
+FedAvg Equal-size Dirichlet,10.0,44,cat__OnlineBackup_Yes,-0.059660513751655396
+FedAvg Equal-size Dirichlet,10.0,44,cat__DeviceProtection_No,0.06871848204464198
+FedAvg Equal-size Dirichlet,10.0,44,cat__DeviceProtection_No internet service,-0.08565453304072855
+FedAvg Equal-size Dirichlet,10.0,44,cat__DeviceProtection_Yes,-0.04564615153023417
+FedAvg Equal-size Dirichlet,10.0,44,cat__TechSupport_No,0.11812758297652116
+FedAvg Equal-size Dirichlet,10.0,44,cat__TechSupport_No internet service,-0.08565453304072855
+FedAvg Equal-size Dirichlet,10.0,44,cat__TechSupport_Yes,-0.09505525246211337
+FedAvg Equal-size Dirichlet,10.0,44,cat__StreamingTV_No,0.00691426624486195
+FedAvg Equal-size Dirichlet,10.0,44,cat__StreamingTV_No internet service,-0.08565453304072855
+FedAvg Equal-size Dirichlet,10.0,44,cat__StreamingTV_Yes,0.016158064269545844
+FedAvg Equal-size Dirichlet,10.0,44,cat__StreamingMovies_No,0.009366588273952887
+FedAvg Equal-size Dirichlet,10.0,44,cat__StreamingMovies_No internet service,-0.08565453304072855
+FedAvg Equal-size Dirichlet,10.0,44,cat__StreamingMovies_Yes,0.013705742240454911
+FedAvg Equal-size Dirichlet,10.0,44,cat__Contract_Month-to-month,0.1578560940746453
+FedAvg Equal-size Dirichlet,10.0,44,cat__Contract_One year,-0.08210390938694728
+FedAvg Equal-size Dirichlet,10.0,44,cat__Contract_Two year,-0.13833438721401878
+FedAvg Equal-size Dirichlet,10.0,44,cat__PaperlessBilling_No,-0.10878109500344842
+FedAvg Equal-size Dirichlet,10.0,44,cat__PaperlessBilling_Yes,0.046198892477127704
+FedAvg Equal-size Dirichlet,10.0,44,cat__PaymentMethod_Bank transfer (automatic),-0.05922852887650403
+FedAvg Equal-size Dirichlet,10.0,44,cat__PaymentMethod_Credit card (automatic),-0.06496461379294456
+FedAvg Equal-size Dirichlet,10.0,44,cat__PaymentMethod_Electronic check,0.10949153393292903
+FedAvg Equal-size Dirichlet,10.0,44,cat__PaymentMethod_Mailed check,-0.04788059378980121
+FedAvg Equal-size Dirichlet,10.0,45,num__SeniorCitizen,0.10618826147266487
+FedAvg Equal-size Dirichlet,10.0,45,num__tenure,-0.30657069131844183
+FedAvg Equal-size Dirichlet,10.0,45,num__MonthlyCharges,0.18141338557451744
+FedAvg Equal-size Dirichlet,10.0,45,num__TotalCharges,-0.16717485657658152
+FedAvg Equal-size Dirichlet,10.0,45,cat__gender_Female,-0.026005315268122893
+FedAvg Equal-size Dirichlet,10.0,45,cat__gender_Male,-0.0366618196550869
+FedAvg Equal-size Dirichlet,10.0,45,cat__Partner_No,0.02561246092869528
+FedAvg Equal-size Dirichlet,10.0,45,cat__Partner_Yes,-0.0882795958519051
+FedAvg Equal-size Dirichlet,10.0,45,cat__Dependents_No,0.02566993830745347
+FedAvg Equal-size Dirichlet,10.0,45,cat__Dependents_Yes,-0.08833707323066324
+FedAvg Equal-size Dirichlet,10.0,45,cat__PhoneService_No,-0.010259778069800374
+FedAvg Equal-size Dirichlet,10.0,45,cat__PhoneService_Yes,-0.05240735685340942
+FedAvg Equal-size Dirichlet,10.0,45,cat__MultipleLines_No,-0.056107083884754716
+FedAvg Equal-size Dirichlet,10.0,45,cat__MultipleLines_No phone service,-0.010259778069800374
+FedAvg Equal-size Dirichlet,10.0,45,cat__MultipleLines_Yes,0.0036997270313453012
+FedAvg Equal-size Dirichlet,10.0,45,cat__InternetService_DSL,-0.10038898312564191
+FedAvg Equal-size Dirichlet,10.0,45,cat__InternetService_Fiber optic,0.1233885052154008
+FedAvg Equal-size Dirichlet,10.0,45,cat__InternetService_No,-0.08566665701296866
+FedAvg Equal-size Dirichlet,10.0,45,cat__OnlineSecurity_No,0.12248745708576571
+FedAvg Equal-size Dirichlet,10.0,45,cat__OnlineSecurity_No internet service,-0.08566665701296866
+FedAvg Equal-size Dirichlet,10.0,45,cat__OnlineSecurity_Yes,-0.0994879349960069
+FedAvg Equal-size Dirichlet,10.0,45,cat__OnlineBackup_No,0.08265651753398659
+FedAvg Equal-size Dirichlet,10.0,45,cat__OnlineBackup_No internet service,-0.08566665701296866
+FedAvg Equal-size Dirichlet,10.0,45,cat__OnlineBackup_Yes,-0.059656995444227756
+FedAvg Equal-size Dirichlet,10.0,45,cat__DeviceProtection_No,0.06914732577133957
+FedAvg Equal-size Dirichlet,10.0,45,cat__DeviceProtection_No internet service,-0.08566665701296866
+FedAvg Equal-size Dirichlet,10.0,45,cat__DeviceProtection_Yes,-0.046147803681580744
+FedAvg Equal-size Dirichlet,10.0,45,cat__TechSupport_No,0.11811310828089613
+FedAvg Equal-size Dirichlet,10.0,45,cat__TechSupport_No internet service,-0.08566665701296866
+FedAvg Equal-size Dirichlet,10.0,45,cat__TechSupport_Yes,-0.09511358619113731
+FedAvg Equal-size Dirichlet,10.0,45,cat__StreamingTV_No,0.006702112110128302
+FedAvg Equal-size Dirichlet,10.0,45,cat__StreamingTV_No internet service,-0.08566665701296866
+FedAvg Equal-size Dirichlet,10.0,45,cat__StreamingTV_Yes,0.016297409979630535
+FedAvg Equal-size Dirichlet,10.0,45,cat__StreamingMovies_No,0.008908879643763013
+FedAvg Equal-size Dirichlet,10.0,45,cat__StreamingMovies_No internet service,-0.08566665701296866
+FedAvg Equal-size Dirichlet,10.0,45,cat__StreamingMovies_Yes,0.014090642445995828
+FedAvg Equal-size Dirichlet,10.0,45,cat__Contract_Month-to-month,0.1578768661135653
+FedAvg Equal-size Dirichlet,10.0,45,cat__Contract_One year,-0.08231255082973651
+FedAvg Equal-size Dirichlet,10.0,45,cat__Contract_Two year,-0.13823145020703861
+FedAvg Equal-size Dirichlet,10.0,45,cat__PaperlessBilling_No,-0.10882029840435596
+FedAvg Equal-size Dirichlet,10.0,45,cat__PaperlessBilling_Yes,0.04615316348114612
+FedAvg Equal-size Dirichlet,10.0,45,cat__PaymentMethod_Bank transfer (automatic),-0.05929218967260025
+FedAvg Equal-size Dirichlet,10.0,45,cat__PaymentMethod_Credit card (automatic),-0.06510013364344688
+FedAvg Equal-size Dirichlet,10.0,45,cat__PaymentMethod_Electronic check,0.10979854616239156
+FedAvg Equal-size Dirichlet,10.0,45,cat__PaymentMethod_Mailed check,-0.048073357769554216
+FedAvg Equal-size Dirichlet,10.0,46,num__SeniorCitizen,0.10649436684247993
+FedAvg Equal-size Dirichlet,10.0,46,num__tenure,-0.3064908592718277
+FedAvg Equal-size Dirichlet,10.0,46,num__MonthlyCharges,0.18144476019769984
+FedAvg Equal-size Dirichlet,10.0,46,num__TotalCharges,-0.16697047202230758
+FedAvg Equal-size Dirichlet,10.0,46,cat__gender_Female,-0.02603373838438761
+FedAvg Equal-size Dirichlet,10.0,46,cat__gender_Male,-0.03661178613113441
+FedAvg Equal-size Dirichlet,10.0,46,cat__Partner_No,0.02566096919283923
+FedAvg Equal-size Dirichlet,10.0,46,cat__Partner_Yes,-0.08830649370836124
+FedAvg Equal-size Dirichlet,10.0,46,cat__Dependents_No,0.02592925346923094
+FedAvg Equal-size Dirichlet,10.0,46,cat__Dependents_Yes,-0.088574777984753
+FedAvg Equal-size Dirichlet,10.0,46,cat__PhoneService_No,-0.010278578503294616
+FedAvg Equal-size Dirichlet,10.0,46,cat__PhoneService_Yes,-0.05236694601222743
+FedAvg Equal-size Dirichlet,10.0,46,cat__MultipleLines_No,-0.05630789681941492
+FedAvg Equal-size Dirichlet,10.0,46,cat__MultipleLines_No phone service,-0.010278578503294616
+FedAvg Equal-size Dirichlet,10.0,46,cat__MultipleLines_Yes,0.003940950807187504
+FedAvg Equal-size Dirichlet,10.0,46,cat__InternetService_DSL,-0.10049414011254947
+FedAvg Equal-size Dirichlet,10.0,46,cat__InternetService_Fiber optic,0.12348846960078372
+FedAvg Equal-size Dirichlet,10.0,46,cat__InternetService_No,-0.08563985400375632
+FedAvg Equal-size Dirichlet,10.0,46,cat__OnlineSecurity_No,0.1224950756810302
+FedAvg Equal-size Dirichlet,10.0,46,cat__OnlineSecurity_No internet service,-0.08563985400375632
+FedAvg Equal-size Dirichlet,10.0,46,cat__OnlineSecurity_Yes,-0.09950074619279589
+FedAvg Equal-size Dirichlet,10.0,46,cat__OnlineBackup_No,0.08252743766933916
+FedAvg Equal-size Dirichlet,10.0,46,cat__OnlineBackup_No internet service,-0.08563985400375632
+FedAvg Equal-size Dirichlet,10.0,46,cat__OnlineBackup_Yes,-0.05953310818110487
+FedAvg Equal-size Dirichlet,10.0,46,cat__DeviceProtection_No,0.06905051546532726
+FedAvg Equal-size Dirichlet,10.0,46,cat__DeviceProtection_No internet service,-0.08563985400375632
+FedAvg Equal-size Dirichlet,10.0,46,cat__DeviceProtection_Yes,-0.04605618597709297
+FedAvg Equal-size Dirichlet,10.0,46,cat__TechSupport_No,0.11825690150968111
+FedAvg Equal-size Dirichlet,10.0,46,cat__TechSupport_No internet service,-0.08563985400375632
+FedAvg Equal-size Dirichlet,10.0,46,cat__TechSupport_Yes,-0.09526257202144688
+FedAvg Equal-size Dirichlet,10.0,46,cat__StreamingTV_No,0.006804386592945227
+FedAvg Equal-size Dirichlet,10.0,46,cat__StreamingTV_No internet service,-0.08563985400375632
+FedAvg Equal-size Dirichlet,10.0,46,cat__StreamingTV_Yes,0.016189942895289047
+FedAvg Equal-size Dirichlet,10.0,46,cat__StreamingMovies_No,0.00899194042176067
+FedAvg Equal-size Dirichlet,10.0,46,cat__StreamingMovies_No internet service,-0.08563985400375632
+FedAvg Equal-size Dirichlet,10.0,46,cat__StreamingMovies_Yes,0.014002389066473598
+FedAvg Equal-size Dirichlet,10.0,46,cat__Contract_Month-to-month,0.15791630910296567
+FedAvg Equal-size Dirichlet,10.0,46,cat__Contract_One year,-0.08218234176907702
+FedAvg Equal-size Dirichlet,10.0,46,cat__Contract_Two year,-0.13837949184941079
+FedAvg Equal-size Dirichlet,10.0,46,cat__PaperlessBilling_No,-0.10859203768105073
+FedAvg Equal-size Dirichlet,10.0,46,cat__PaperlessBilling_Yes,0.04594651316552867
+FedAvg Equal-size Dirichlet,10.0,46,cat__PaymentMethod_Bank transfer (automatic),-0.05921393896972372
+FedAvg Equal-size Dirichlet,10.0,46,cat__PaymentMethod_Credit card (automatic),-0.06481196553530358
+FedAvg Equal-size Dirichlet,10.0,46,cat__PaymentMethod_Electronic check,0.10933678294982324
+FedAvg Equal-size Dirichlet,10.0,46,cat__PaymentMethod_Mailed check,-0.047956402960317925
+FedAvg Equal-size Dirichlet,1.0,42,num__SeniorCitizen,0.10482870086870072
+FedAvg Equal-size Dirichlet,1.0,42,num__tenure,-0.3037728826035718
+FedAvg Equal-size Dirichlet,1.0,42,num__MonthlyCharges,0.17954756860262852
+FedAvg Equal-size Dirichlet,1.0,42,num__TotalCharges,-0.16517322236077087
+FedAvg Equal-size Dirichlet,1.0,42,cat__gender_Female,-0.026607336518016847
+FedAvg Equal-size Dirichlet,1.0,42,cat__gender_Male,-0.03562197338907226
+FedAvg Equal-size Dirichlet,1.0,42,cat__Partner_No,0.025760687776639323
+FedAvg Equal-size Dirichlet,1.0,42,cat__Partner_Yes,-0.08798999768372842
+FedAvg Equal-size Dirichlet,1.0,42,cat__Dependents_No,0.026249979109291218
+FedAvg Equal-size Dirichlet,1.0,42,cat__Dependents_Yes,-0.08847928901638033
+FedAvg Equal-size Dirichlet,1.0,42,cat__PhoneService_No,-0.010432327170795112
+FedAvg Equal-size Dirichlet,1.0,42,cat__PhoneService_Yes,-0.05179698273629399
+FedAvg Equal-size Dirichlet,1.0,42,cat__MultipleLines_No,-0.054869930306298394
+FedAvg Equal-size Dirichlet,1.0,42,cat__MultipleLines_No phone service,-0.010432327170795112
+FedAvg Equal-size Dirichlet,1.0,42,cat__MultipleLines_Yes,0.003072947570004394
+FedAvg Equal-size Dirichlet,1.0,42,cat__InternetService_DSL,-0.09975357121386726
+FedAvg Equal-size Dirichlet,1.0,42,cat__InternetService_Fiber optic,0.12216465145283667
+FedAvg Equal-size Dirichlet,1.0,42,cat__InternetService_No,-0.08464039014605851
+FedAvg Equal-size Dirichlet,1.0,42,cat__OnlineSecurity_No,0.12053688376435724
+FedAvg Equal-size Dirichlet,1.0,42,cat__OnlineSecurity_No internet service,-0.08464039014605851
+FedAvg Equal-size Dirichlet,1.0,42,cat__OnlineSecurity_Yes,-0.09812580352538787
+FedAvg Equal-size Dirichlet,1.0,42,cat__OnlineBackup_No,0.08141927573039083
+FedAvg Equal-size Dirichlet,1.0,42,cat__OnlineBackup_No internet service,-0.08464039014605851
+FedAvg Equal-size Dirichlet,1.0,42,cat__OnlineBackup_Yes,-0.05900819549142146
+FedAvg Equal-size Dirichlet,1.0,42,cat__DeviceProtection_No,0.06776540861238724
+FedAvg Equal-size Dirichlet,1.0,42,cat__DeviceProtection_No internet service,-0.08464039014605851
+FedAvg Equal-size Dirichlet,1.0,42,cat__DeviceProtection_Yes,-0.045354328373417845
+FedAvg Equal-size Dirichlet,1.0,42,cat__TechSupport_No,0.11649164462942758
+FedAvg Equal-size Dirichlet,1.0,42,cat__TechSupport_No internet service,-0.08464039014605851
+FedAvg Equal-size Dirichlet,1.0,42,cat__TechSupport_Yes,-0.09408056439045814
+FedAvg Equal-size Dirichlet,1.0,42,cat__StreamingTV_No,0.006680060484734842
+FedAvg Equal-size Dirichlet,1.0,42,cat__StreamingTV_No internet service,-0.08464039014605851
+FedAvg Equal-size Dirichlet,1.0,42,cat__StreamingTV_Yes,0.01573101975423458
+FedAvg Equal-size Dirichlet,1.0,42,cat__StreamingMovies_No,0.008770580515722895
+FedAvg Equal-size Dirichlet,1.0,42,cat__StreamingMovies_No internet service,-0.08464039014605851
+FedAvg Equal-size Dirichlet,1.0,42,cat__StreamingMovies_Yes,0.01364049972324654
+FedAvg Equal-size Dirichlet,1.0,42,cat__Contract_Month-to-month,0.1563615148791663
+FedAvg Equal-size Dirichlet,1.0,42,cat__Contract_One year,-0.0812108817795232
+FedAvg Equal-size Dirichlet,1.0,42,cat__Contract_Two year,-0.13737994300673217
+FedAvg Equal-size Dirichlet,1.0,42,cat__PaperlessBilling_No,-0.10736015372216728
+FedAvg Equal-size Dirichlet,1.0,42,cat__PaperlessBilling_Yes,0.04513084381507814
+FedAvg Equal-size Dirichlet,1.0,42,cat__PaymentMethod_Bank transfer (automatic),-0.05842897971531095
+FedAvg Equal-size Dirichlet,1.0,42,cat__PaymentMethod_Credit card (automatic),-0.06463680198845353
+FedAvg Equal-size Dirichlet,1.0,42,cat__PaymentMethod_Electronic check,0.10832676022349977
+FedAvg Equal-size Dirichlet,1.0,42,cat__PaymentMethod_Mailed check,-0.047490288426824366
+FedAvg Equal-size Dirichlet,1.0,43,num__SeniorCitizen,0.1056653164357774
+FedAvg Equal-size Dirichlet,1.0,43,num__tenure,-0.30111916837439373
+FedAvg Equal-size Dirichlet,1.0,43,num__MonthlyCharges,0.17825673968755495
+FedAvg Equal-size Dirichlet,1.0,43,num__TotalCharges,-0.16420107057160235
+FedAvg Equal-size Dirichlet,1.0,43,cat__gender_Female,-0.025160737284662792
+FedAvg Equal-size Dirichlet,1.0,43,cat__gender_Male,-0.036897452856535756
+FedAvg Equal-size Dirichlet,1.0,43,cat__Partner_No,0.02520489547371772
+FedAvg Equal-size Dirichlet,1.0,43,cat__Partner_Yes,-0.0872630856149162
+FedAvg Equal-size Dirichlet,1.0,43,cat__Dependents_No,0.02558521254310278
+FedAvg Equal-size Dirichlet,1.0,43,cat__Dependents_Yes,-0.08764340268430125
+FedAvg Equal-size Dirichlet,1.0,43,cat__PhoneService_No,-0.009683609028102945
+FedAvg Equal-size Dirichlet,1.0,43,cat__PhoneService_Yes,-0.05237458111309562
+FedAvg Equal-size Dirichlet,1.0,43,cat__MultipleLines_No,-0.05545476099897968
+FedAvg Equal-size Dirichlet,1.0,43,cat__MultipleLines_No phone service,-0.009683609028102945
+FedAvg Equal-size Dirichlet,1.0,43,cat__MultipleLines_Yes,0.003080179885884096
+FedAvg Equal-size Dirichlet,1.0,43,cat__InternetService_DSL,-0.09790828869185765
+FedAvg Equal-size Dirichlet,1.0,43,cat__InternetService_Fiber optic,0.12065601724885872
+FedAvg Equal-size Dirichlet,1.0,43,cat__InternetService_No,-0.08480591869819967
+FedAvg Equal-size Dirichlet,1.0,43,cat__OnlineSecurity_No,0.12024218540750987
+FedAvg Equal-size Dirichlet,1.0,43,cat__OnlineSecurity_No internet service,-0.08480591869819967
+FedAvg Equal-size Dirichlet,1.0,43,cat__OnlineSecurity_Yes,-0.0974944568505087
+FedAvg Equal-size Dirichlet,1.0,43,cat__OnlineBackup_No,0.08113212617135376
+FedAvg Equal-size Dirichlet,1.0,43,cat__OnlineBackup_No internet service,-0.08480591869819967
+FedAvg Equal-size Dirichlet,1.0,43,cat__OnlineBackup_Yes,-0.05838439761435264
+FedAvg Equal-size Dirichlet,1.0,43,cat__DeviceProtection_No,0.06811098295137072
+FedAvg Equal-size Dirichlet,1.0,43,cat__DeviceProtection_No internet service,-0.08480591869819967
+FedAvg Equal-size Dirichlet,1.0,43,cat__DeviceProtection_Yes,-0.04536325439436955
+FedAvg Equal-size Dirichlet,1.0,43,cat__TechSupport_No,0.11578404833057035
+FedAvg Equal-size Dirichlet,1.0,43,cat__TechSupport_No internet service,-0.08480591869819967
+FedAvg Equal-size Dirichlet,1.0,43,cat__TechSupport_Yes,-0.09303631977356923
+FedAvg Equal-size Dirichlet,1.0,43,cat__StreamingTV_No,0.007067543606455066
+FedAvg Equal-size Dirichlet,1.0,43,cat__StreamingTV_No internet service,-0.08480591869819967
+FedAvg Equal-size Dirichlet,1.0,43,cat__StreamingTV_Yes,0.01568018495054607
+FedAvg Equal-size Dirichlet,1.0,43,cat__StreamingMovies_No,0.008896890414939117
+FedAvg Equal-size Dirichlet,1.0,43,cat__StreamingMovies_No internet service,-0.08480591869819967
+FedAvg Equal-size Dirichlet,1.0,43,cat__StreamingMovies_Yes,0.01385083814206204
+FedAvg Equal-size Dirichlet,1.0,43,cat__Contract_Month-to-month,0.1556853939850135
+FedAvg Equal-size Dirichlet,1.0,43,cat__Contract_One year,-0.08130351059108494
+FedAvg Equal-size Dirichlet,1.0,43,cat__Contract_Two year,-0.13644007353512705
+FedAvg Equal-size Dirichlet,1.0,43,cat__PaperlessBilling_No,-0.10652557199985468
+FedAvg Equal-size Dirichlet,1.0,43,cat__PaperlessBilling_Yes,0.044467381858656174
+FedAvg Equal-size Dirichlet,1.0,43,cat__PaymentMethod_Bank transfer (automatic),-0.0582937618691323
+FedAvg Equal-size Dirichlet,1.0,43,cat__PaymentMethod_Credit card (automatic),-0.06400046843611706
+FedAvg Equal-size Dirichlet,1.0,43,cat__PaymentMethod_Electronic check,0.1071451937114524
+FedAvg Equal-size Dirichlet,1.0,43,cat__PaymentMethod_Mailed check,-0.04690915354740152
+FedAvg Equal-size Dirichlet,1.0,44,num__SeniorCitizen,0.1042085969751095
+FedAvg Equal-size Dirichlet,1.0,44,num__tenure,-0.2972610185485399
+FedAvg Equal-size Dirichlet,1.0,44,num__MonthlyCharges,0.17579671497971663
+FedAvg Equal-size Dirichlet,1.0,44,num__TotalCharges,-0.16108265812469752
+FedAvg Equal-size Dirichlet,1.0,44,cat__gender_Female,-0.025412101563808378
+FedAvg Equal-size Dirichlet,1.0,44,cat__gender_Male,-0.03620154660522291
+FedAvg Equal-size Dirichlet,1.0,44,cat__Partner_No,0.024730415509211824
+FedAvg Equal-size Dirichlet,1.0,44,cat__Partner_Yes,-0.08634406367824304
+FedAvg Equal-size Dirichlet,1.0,44,cat__Dependents_No,0.024891712764438707
+FedAvg Equal-size Dirichlet,1.0,44,cat__Dependents_Yes,-0.08650536093346996
+FedAvg Equal-size Dirichlet,1.0,44,cat__PhoneService_No,-0.010171525938688974
+FedAvg Equal-size Dirichlet,1.0,44,cat__PhoneService_Yes,-0.051442122230342315
+FedAvg Equal-size Dirichlet,1.0,44,cat__MultipleLines_No,-0.054698221212906656
+FedAvg Equal-size Dirichlet,1.0,44,cat__MultipleLines_No phone service,-0.010171525938688974
+FedAvg Equal-size Dirichlet,1.0,44,cat__MultipleLines_Yes,0.0032560989825643214
+FedAvg Equal-size Dirichlet,1.0,44,cat__InternetService_DSL,-0.09694995834150168
+FedAvg Equal-size Dirichlet,1.0,44,cat__InternetService_Fiber optic,0.11879858441078524
+FedAvg Equal-size Dirichlet,1.0,44,cat__InternetService_No,-0.08346227423831486
+FedAvg Equal-size Dirichlet,1.0,44,cat__OnlineSecurity_No,0.11799889395350112
+FedAvg Equal-size Dirichlet,1.0,44,cat__OnlineSecurity_No internet service,-0.08346227423831486
+FedAvg Equal-size Dirichlet,1.0,44,cat__OnlineSecurity_Yes,-0.09615026788421757
+FedAvg Equal-size Dirichlet,1.0,44,cat__OnlineBackup_No,0.07880655095123153
+FedAvg Equal-size Dirichlet,1.0,44,cat__OnlineBackup_No internet service,-0.08346227423831486
+FedAvg Equal-size Dirichlet,1.0,44,cat__OnlineBackup_Yes,-0.05695792488194795
+FedAvg Equal-size Dirichlet,1.0,44,cat__DeviceProtection_No,0.06678499647734859
+FedAvg Equal-size Dirichlet,1.0,44,cat__DeviceProtection_No internet service,-0.08346227423831486
+FedAvg Equal-size Dirichlet,1.0,44,cat__DeviceProtection_Yes,-0.04493637040806503
+FedAvg Equal-size Dirichlet,1.0,44,cat__TechSupport_No,0.11436775475316756
+FedAvg Equal-size Dirichlet,1.0,44,cat__TechSupport_No internet service,-0.08346227423831486
+FedAvg Equal-size Dirichlet,1.0,44,cat__TechSupport_Yes,-0.092519128683884
+FedAvg Equal-size Dirichlet,1.0,44,cat__StreamingTV_No,0.006931675630009396
+FedAvg Equal-size Dirichlet,1.0,44,cat__StreamingTV_No internet service,-0.08346227423831486
+FedAvg Equal-size Dirichlet,1.0,44,cat__StreamingTV_Yes,0.014916950439274157
+FedAvg Equal-size Dirichlet,1.0,44,cat__StreamingMovies_No,0.008834786973968504
+FedAvg Equal-size Dirichlet,1.0,44,cat__StreamingMovies_No internet service,-0.08346227423831486
+FedAvg Equal-size Dirichlet,1.0,44,cat__StreamingMovies_Yes,0.01301383909531503
+FedAvg Equal-size Dirichlet,1.0,44,cat__Contract_Month-to-month,0.1531499614861529
+FedAvg Equal-size Dirichlet,1.0,44,cat__Contract_One year,-0.07964998555845756
+FedAvg Equal-size Dirichlet,1.0,44,cat__Contract_Two year,-0.1351136240967266
+FedAvg Equal-size Dirichlet,1.0,44,cat__PaperlessBilling_No,-0.10525505045742323
+FedAvg Equal-size Dirichlet,1.0,44,cat__PaperlessBilling_Yes,0.04364140228839195
+FedAvg Equal-size Dirichlet,1.0,44,cat__PaymentMethod_Bank transfer (automatic),-0.05651398321042252
+FedAvg Equal-size Dirichlet,1.0,44,cat__PaymentMethod_Credit card (automatic),-0.06272600449440749
+FedAvg Equal-size Dirichlet,1.0,44,cat__PaymentMethod_Electronic check,0.10457185419461769
+FedAvg Equal-size Dirichlet,1.0,44,cat__PaymentMethod_Mailed check,-0.04694551465881896
+FedAvg Equal-size Dirichlet,1.0,45,num__SeniorCitizen,0.10540247498347319
+FedAvg Equal-size Dirichlet,1.0,45,num__tenure,-0.30020317620201065
+FedAvg Equal-size Dirichlet,1.0,45,num__MonthlyCharges,0.1777983755574577
+FedAvg Equal-size Dirichlet,1.0,45,num__TotalCharges,-0.16332112670923812
+FedAvg Equal-size Dirichlet,1.0,45,cat__gender_Female,-0.02566734471410407
+FedAvg Equal-size Dirichlet,1.0,45,cat__gender_Male,-0.03627998028937896
+FedAvg Equal-size Dirichlet,1.0,45,cat__Partner_No,0.025809129929198076
+FedAvg Equal-size Dirichlet,1.0,45,cat__Partner_Yes,-0.08775645493268108
+FedAvg Equal-size Dirichlet,1.0,45,cat__Dependents_No,0.025108527818878085
+FedAvg Equal-size Dirichlet,1.0,45,cat__Dependents_Yes,-0.08705585282236113
+FedAvg Equal-size Dirichlet,1.0,45,cat__PhoneService_No,-0.01007018090997784
+FedAvg Equal-size Dirichlet,1.0,45,cat__PhoneService_Yes,-0.051877144093505176
+FedAvg Equal-size Dirichlet,1.0,45,cat__MultipleLines_No,-0.054906818536003564
+FedAvg Equal-size Dirichlet,1.0,45,cat__MultipleLines_No phone service,-0.01007018090997784
+FedAvg Equal-size Dirichlet,1.0,45,cat__MultipleLines_Yes,0.0030296744424983895
+FedAvg Equal-size Dirichlet,1.0,45,cat__InternetService_DSL,-0.09823686626750078
+FedAvg Equal-size Dirichlet,1.0,45,cat__InternetService_Fiber optic,0.12055976934577016
+FedAvg Equal-size Dirichlet,1.0,45,cat__InternetService_No,-0.08427022808175236
+FedAvg Equal-size Dirichlet,1.0,45,cat__OnlineSecurity_No,0.11932406720514227
+FedAvg Equal-size Dirichlet,1.0,45,cat__OnlineSecurity_No internet service,-0.08427022808175236
+FedAvg Equal-size Dirichlet,1.0,45,cat__OnlineSecurity_Yes,-0.09700116412687293
+FedAvg Equal-size Dirichlet,1.0,45,cat__OnlineBackup_No,0.08027542033948458
+FedAvg Equal-size Dirichlet,1.0,45,cat__OnlineBackup_No internet service,-0.08427022808175236
+FedAvg Equal-size Dirichlet,1.0,45,cat__OnlineBackup_Yes,-0.057952517261215225
+FedAvg Equal-size Dirichlet,1.0,45,cat__DeviceProtection_No,0.06760558996823
+FedAvg Equal-size Dirichlet,1.0,45,cat__DeviceProtection_No internet service,-0.08427022808175236
+FedAvg Equal-size Dirichlet,1.0,45,cat__DeviceProtection_Yes,-0.045282686889960656
+FedAvg Equal-size Dirichlet,1.0,45,cat__TechSupport_No,0.11524270396196391
+FedAvg Equal-size Dirichlet,1.0,45,cat__TechSupport_No internet service,-0.08427022808175236
+FedAvg Equal-size Dirichlet,1.0,45,cat__TechSupport_Yes,-0.09291980088369463
+FedAvg Equal-size Dirichlet,1.0,45,cat__StreamingTV_No,0.006900849976228942
+FedAvg Equal-size Dirichlet,1.0,45,cat__StreamingTV_No internet service,-0.08427022808175236
+FedAvg Equal-size Dirichlet,1.0,45,cat__StreamingTV_Yes,0.0154220531020404
+FedAvg Equal-size Dirichlet,1.0,45,cat__StreamingMovies_No,0.008995671302803716
+FedAvg Equal-size Dirichlet,1.0,45,cat__StreamingMovies_No internet service,-0.08427022808175236
+FedAvg Equal-size Dirichlet,1.0,45,cat__StreamingMovies_Yes,0.013327231775465609
+FedAvg Equal-size Dirichlet,1.0,45,cat__Contract_Month-to-month,0.15461090294931584
+FedAvg Equal-size Dirichlet,1.0,45,cat__Contract_One year,-0.08099125025628832
+FedAvg Equal-size Dirichlet,1.0,45,cat__Contract_Two year,-0.1355669776965105
+FedAvg Equal-size Dirichlet,1.0,45,cat__PaperlessBilling_No,-0.10623605145271542
+FedAvg Equal-size Dirichlet,1.0,45,cat__PaperlessBilling_Yes,0.04428872644923244
+FedAvg Equal-size Dirichlet,1.0,45,cat__PaymentMethod_Bank transfer (automatic),-0.05797148017565033
+FedAvg Equal-size Dirichlet,1.0,45,cat__PaymentMethod_Credit card (automatic),-0.0632685473059313
+FedAvg Equal-size Dirichlet,1.0,45,cat__PaymentMethod_Electronic check,0.10622846175261412
+FedAvg Equal-size Dirichlet,1.0,45,cat__PaymentMethod_Mailed check,-0.046935759274515494
+FedAvg Equal-size Dirichlet,1.0,46,num__SeniorCitizen,0.1000178697019413
+FedAvg Equal-size Dirichlet,1.0,46,num__tenure,-0.28935168003824446
+FedAvg Equal-size Dirichlet,1.0,46,num__MonthlyCharges,0.17074277191956935
+FedAvg Equal-size Dirichlet,1.0,46,num__TotalCharges,-0.15678717499656414
+FedAvg Equal-size Dirichlet,1.0,46,cat__gender_Female,-0.023610731326877944
+FedAvg Equal-size Dirichlet,1.0,46,cat__gender_Male,-0.03654823419131064
+FedAvg Equal-size Dirichlet,1.0,46,cat__Partner_No,0.02365853117599528
+FedAvg Equal-size Dirichlet,1.0,46,cat__Partner_Yes,-0.08381749669418381
+FedAvg Equal-size Dirichlet,1.0,46,cat__Dependents_No,0.02355721076274339
+FedAvg Equal-size Dirichlet,1.0,46,cat__Dependents_Yes,-0.08371617628093196
+FedAvg Equal-size Dirichlet,1.0,46,cat__PhoneService_No,-0.009648723557924817
+FedAvg Equal-size Dirichlet,1.0,46,cat__PhoneService_Yes,-0.05051024196026377
+FedAvg Equal-size Dirichlet,1.0,46,cat__MultipleLines_No,-0.053139673465720204
+FedAvg Equal-size Dirichlet,1.0,46,cat__MultipleLines_No phone service,-0.009648723557924817
+FedAvg Equal-size Dirichlet,1.0,46,cat__MultipleLines_Yes,0.0026294315054564707
+FedAvg Equal-size Dirichlet,1.0,46,cat__InternetService_DSL,-0.0922946173257701
+FedAvg Equal-size Dirichlet,1.0,46,cat__InternetService_Fiber optic,0.11397301471790244
+FedAvg Equal-size Dirichlet,1.0,46,cat__InternetService_No,-0.08183736291032083
+FedAvg Equal-size Dirichlet,1.0,46,cat__OnlineSecurity_No,0.11484323757342088
+FedAvg Equal-size Dirichlet,1.0,46,cat__OnlineSecurity_No internet service,-0.08183736291032083
+FedAvg Equal-size Dirichlet,1.0,46,cat__OnlineSecurity_Yes,-0.09316484018128855
+FedAvg Equal-size Dirichlet,1.0,46,cat__OnlineBackup_No,0.07757375818487919
+FedAvg Equal-size Dirichlet,1.0,46,cat__OnlineBackup_No internet service,-0.08183736291032083
+FedAvg Equal-size Dirichlet,1.0,46,cat__OnlineBackup_Yes,-0.05589536079274693
+FedAvg Equal-size Dirichlet,1.0,46,cat__DeviceProtection_No,0.06575628256801389
+FedAvg Equal-size Dirichlet,1.0,46,cat__DeviceProtection_No internet service,-0.08183736291032083
+FedAvg Equal-size Dirichlet,1.0,46,cat__DeviceProtection_Yes,-0.044077885175881536
+FedAvg Equal-size Dirichlet,1.0,46,cat__TechSupport_No,0.10942872173764435
+FedAvg Equal-size Dirichlet,1.0,46,cat__TechSupport_No internet service,-0.08183736291032083
+FedAvg Equal-size Dirichlet,1.0,46,cat__TechSupport_Yes,-0.08775032434551203
+FedAvg Equal-size Dirichlet,1.0,46,cat__StreamingTV_No,0.005968020790247393
+FedAvg Equal-size Dirichlet,1.0,46,cat__StreamingTV_No internet service,-0.08183736291032083
+FedAvg Equal-size Dirichlet,1.0,46,cat__StreamingTV_Yes,0.015710376601884964
+FedAvg Equal-size Dirichlet,1.0,46,cat__StreamingMovies_No,0.009097257776930006
+FedAvg Equal-size Dirichlet,1.0,46,cat__StreamingMovies_No internet service,-0.08183736291032083
+FedAvg Equal-size Dirichlet,1.0,46,cat__StreamingMovies_Yes,0.012581139615202307
+FedAvg Equal-size Dirichlet,1.0,46,cat__Contract_Month-to-month,0.14810378158681975
+FedAvg Equal-size Dirichlet,1.0,46,cat__Contract_One year,-0.07702550711875421
+FedAvg Equal-size Dirichlet,1.0,46,cat__Contract_Two year,-0.1312372399862542
+FedAvg Equal-size Dirichlet,1.0,46,cat__PaperlessBilling_No,-0.10235933253808648
+FedAvg Equal-size Dirichlet,1.0,46,cat__PaperlessBilling_Yes,0.04220036701989799
+FedAvg Equal-size Dirichlet,1.0,46,cat__PaymentMethod_Bank transfer (automatic),-0.05657815122987689
+FedAvg Equal-size Dirichlet,1.0,46,cat__PaymentMethod_Credit card (automatic),-0.0616278435623344
+FedAvg Equal-size Dirichlet,1.0,46,cat__PaymentMethod_Electronic check,0.1034112209135152
+FedAvg Equal-size Dirichlet,1.0,46,cat__PaymentMethod_Mailed check,-0.04536419163949238
+FedAvg Equal-size Dirichlet,0.5,42,num__SeniorCitizen,0.10303731210448962
+FedAvg Equal-size Dirichlet,0.5,42,num__tenure,-0.2979245786603323
+FedAvg Equal-size Dirichlet,0.5,42,num__MonthlyCharges,0.1755960167480823
+FedAvg Equal-size Dirichlet,0.5,42,num__TotalCharges,-0.16185042141691233
+FedAvg Equal-size Dirichlet,0.5,42,cat__gender_Female,-0.025972773502392132
+FedAvg Equal-size Dirichlet,0.5,42,cat__gender_Male,-0.03565470219910018
+FedAvg Equal-size Dirichlet,0.5,42,cat__Partner_No,0.02464266947691688
+FedAvg Equal-size Dirichlet,0.5,42,cat__Partner_Yes,-0.08627014517840914
+FedAvg Equal-size Dirichlet,0.5,42,cat__Dependents_No,0.024772582866107836
+FedAvg Equal-size Dirichlet,0.5,42,cat__Dependents_Yes,-0.08640005856760016
+FedAvg Equal-size Dirichlet,0.5,42,cat__PhoneService_No,-0.010125401569080022
+FedAvg Equal-size Dirichlet,0.5,42,cat__PhoneService_Yes,-0.051502074132412264
+FedAvg Equal-size Dirichlet,0.5,42,cat__MultipleLines_No,-0.054130561342511214
+FedAvg Equal-size Dirichlet,0.5,42,cat__MultipleLines_No phone service,-0.010125401569080022
+FedAvg Equal-size Dirichlet,0.5,42,cat__MultipleLines_Yes,0.002628487210098925
+FedAvg Equal-size Dirichlet,0.5,42,cat__InternetService_DSL,-0.09667283922143244
+FedAvg Equal-size Dirichlet,0.5,42,cat__InternetService_Fiber optic,0.11845536559888438
+FedAvg Equal-size Dirichlet,0.5,42,cat__InternetService_No,-0.0834100020789442
+FedAvg Equal-size Dirichlet,0.5,42,cat__OnlineSecurity_No,0.11788656686439966
+FedAvg Equal-size Dirichlet,0.5,42,cat__OnlineSecurity_No internet service,-0.0834100020789442
+FedAvg Equal-size Dirichlet,0.5,42,cat__OnlineSecurity_Yes,-0.09610404048694779
+FedAvg Equal-size Dirichlet,0.5,42,cat__OnlineBackup_No,0.0799673139561242
+FedAvg Equal-size Dirichlet,0.5,42,cat__OnlineBackup_No internet service,-0.0834100020789442
+FedAvg Equal-size Dirichlet,0.5,42,cat__OnlineBackup_Yes,-0.0581847875786723
+FedAvg Equal-size Dirichlet,0.5,42,cat__DeviceProtection_No,0.06583994271781074
+FedAvg Equal-size Dirichlet,0.5,42,cat__DeviceProtection_No internet service,-0.0834100020789442
+FedAvg Equal-size Dirichlet,0.5,42,cat__DeviceProtection_Yes,-0.044057416340358826
+FedAvg Equal-size Dirichlet,0.5,42,cat__TechSupport_No,0.11318960899860103
+FedAvg Equal-size Dirichlet,0.5,42,cat__TechSupport_No internet service,-0.0834100020789442
+FedAvg Equal-size Dirichlet,0.5,42,cat__TechSupport_Yes,-0.09140708262114909
+FedAvg Equal-size Dirichlet,0.5,42,cat__StreamingTV_No,0.006391231330470228
+FedAvg Equal-size Dirichlet,0.5,42,cat__StreamingTV_No internet service,-0.0834100020789442
+FedAvg Equal-size Dirichlet,0.5,42,cat__StreamingTV_Yes,0.015391295046981675
+FedAvg Equal-size Dirichlet,0.5,42,cat__StreamingMovies_No,0.008831554033473849
+FedAvg Equal-size Dirichlet,0.5,42,cat__StreamingMovies_No internet service,-0.0834100020789442
+FedAvg Equal-size Dirichlet,0.5,42,cat__StreamingMovies_Yes,0.012950972343978058
+FedAvg Equal-size Dirichlet,0.5,42,cat__Contract_Month-to-month,0.15271585842970845
+FedAvg Equal-size Dirichlet,0.5,42,cat__Contract_One year,-0.07929870565139724
+FedAvg Equal-size Dirichlet,0.5,42,cat__Contract_Two year,-0.13504462847980353
+FedAvg Equal-size Dirichlet,0.5,42,cat__PaperlessBilling_No,-0.10569873089830019
+FedAvg Equal-size Dirichlet,0.5,42,cat__PaperlessBilling_Yes,0.044071255196807865
+FedAvg Equal-size Dirichlet,0.5,42,cat__PaymentMethod_Bank transfer (automatic),-0.057468106321292435
+FedAvg Equal-size Dirichlet,0.5,42,cat__PaymentMethod_Credit card (automatic),-0.06308670432641601
+FedAvg Equal-size Dirichlet,0.5,42,cat__PaymentMethod_Electronic check,0.10493141070106235
+FedAvg Equal-size Dirichlet,0.5,42,cat__PaymentMethod_Mailed check,-0.04600407575484622
+FedAvg Equal-size Dirichlet,0.5,43,num__SeniorCitizen,0.1027132691420371
+FedAvg Equal-size Dirichlet,0.5,43,num__tenure,-0.2981998878325074
+FedAvg Equal-size Dirichlet,0.5,43,num__MonthlyCharges,0.17632425872152602
+FedAvg Equal-size Dirichlet,0.5,43,num__TotalCharges,-0.16163766288796919
+FedAvg Equal-size Dirichlet,0.5,43,cat__gender_Female,-0.025542420698746373
+FedAvg Equal-size Dirichlet,0.5,43,cat__gender_Male,-0.03617120773486623
+FedAvg Equal-size Dirichlet,0.5,43,cat__Partner_No,0.02461346497252882
+FedAvg Equal-size Dirichlet,0.5,43,cat__Partner_Yes,-0.08632709340614138
+FedAvg Equal-size Dirichlet,0.5,43,cat__Dependents_No,0.024436696960306516
+FedAvg Equal-size Dirichlet,0.5,43,cat__Dependents_Yes,-0.08615032539391912
+FedAvg Equal-size Dirichlet,0.5,43,cat__PhoneService_No,-0.010121949155257826
+FedAvg Equal-size Dirichlet,0.5,43,cat__PhoneService_Yes,-0.05159167927835485
+FedAvg Equal-size Dirichlet,0.5,43,cat__MultipleLines_No,-0.05505421227973106
+FedAvg Equal-size Dirichlet,0.5,43,cat__MultipleLines_No phone service,-0.010121949155257826
+FedAvg Equal-size Dirichlet,0.5,43,cat__MultipleLines_Yes,0.0034625330013762752
+FedAvg Equal-size Dirichlet,0.5,43,cat__InternetService_DSL,-0.09773321048601663
+FedAvg Equal-size Dirichlet,0.5,43,cat__InternetService_Fiber optic,0.11950808256002449
+FedAvg Equal-size Dirichlet,0.5,43,cat__InternetService_No,-0.08348850050762041
+FedAvg Equal-size Dirichlet,0.5,43,cat__OnlineSecurity_No,0.11802703414124564
+FedAvg Equal-size Dirichlet,0.5,43,cat__OnlineSecurity_No internet service,-0.08348850050762041
+FedAvg Equal-size Dirichlet,0.5,43,cat__OnlineSecurity_Yes,-0.09625216206723779
+FedAvg Equal-size Dirichlet,0.5,43,cat__OnlineBackup_No,0.07961900587627688
+FedAvg Equal-size Dirichlet,0.5,43,cat__OnlineBackup_No internet service,-0.08348850050762041
+FedAvg Equal-size Dirichlet,0.5,43,cat__OnlineBackup_Yes,-0.05784413380226908
+FedAvg Equal-size Dirichlet,0.5,43,cat__DeviceProtection_No,0.06688935800584478
+FedAvg Equal-size Dirichlet,0.5,43,cat__DeviceProtection_No internet service,-0.08348850050762041
+FedAvg Equal-size Dirichlet,0.5,43,cat__DeviceProtection_Yes,-0.04511448593183694
+FedAvg Equal-size Dirichlet,0.5,43,cat__TechSupport_No,0.11405636557678427
+FedAvg Equal-size Dirichlet,0.5,43,cat__TechSupport_No internet service,-0.08348850050762041
+FedAvg Equal-size Dirichlet,0.5,43,cat__TechSupport_Yes,-0.09228149350277647
+FedAvg Equal-size Dirichlet,0.5,43,cat__StreamingTV_No,0.006765872373339792
+FedAvg Equal-size Dirichlet,0.5,43,cat__StreamingTV_No internet service,-0.08348850050762041
+FedAvg Equal-size Dirichlet,0.5,43,cat__StreamingTV_Yes,0.015008999700668022
+FedAvg Equal-size Dirichlet,0.5,43,cat__StreamingMovies_No,0.00896510517018172
+FedAvg Equal-size Dirichlet,0.5,43,cat__StreamingMovies_No internet service,-0.08348850050762041
+FedAvg Equal-size Dirichlet,0.5,43,cat__StreamingMovies_Yes,0.012809766903826096
+FedAvg Equal-size Dirichlet,0.5,43,cat__Contract_Month-to-month,0.1529499403379539
+FedAvg Equal-size Dirichlet,0.5,43,cat__Contract_One year,-0.07960138083051492
+FedAvg Equal-size Dirichlet,0.5,43,cat__Contract_Two year,-0.1350621879410516
+FedAvg Equal-size Dirichlet,0.5,43,cat__PaperlessBilling_No,-0.10573649308764914
+FedAvg Equal-size Dirichlet,0.5,43,cat__PaperlessBilling_Yes,0.044022864654036556
+FedAvg Equal-size Dirichlet,0.5,43,cat__PaymentMethod_Bank transfer (automatic),-0.05766621006774635
+FedAvg Equal-size Dirichlet,0.5,43,cat__PaymentMethod_Credit card (automatic),-0.06295380070182793
+FedAvg Equal-size Dirichlet,0.5,43,cat__PaymentMethod_Electronic check,0.10574142973673731
+FedAvg Equal-size Dirichlet,0.5,43,cat__PaymentMethod_Mailed check,-0.046835047400775584
+FedAvg Equal-size Dirichlet,0.5,44,num__SeniorCitizen,0.10392921180607331
+FedAvg Equal-size Dirichlet,0.5,44,num__tenure,-0.2976176693896553
+FedAvg Equal-size Dirichlet,0.5,44,num__MonthlyCharges,0.17550199308229744
+FedAvg Equal-size Dirichlet,0.5,44,num__TotalCharges,-0.16138798761060236
+FedAvg Equal-size Dirichlet,0.5,44,cat__gender_Female,-0.025415728972644575
+FedAvg Equal-size Dirichlet,0.5,44,cat__gender_Male,-0.03629225758580686
+FedAvg Equal-size Dirichlet,0.5,44,cat__Partner_No,0.024389863851273036
+FedAvg Equal-size Dirichlet,0.5,44,cat__Partner_Yes,-0.08609785040972438
+FedAvg Equal-size Dirichlet,0.5,44,cat__Dependents_No,0.024484875526283454
+FedAvg Equal-size Dirichlet,0.5,44,cat__Dependents_Yes,-0.08619286208473485
+FedAvg Equal-size Dirichlet,0.5,44,cat__PhoneService_No,-0.009519651046871335
+FedAvg Equal-size Dirichlet,0.5,44,cat__PhoneService_Yes,-0.0521883355115801
+FedAvg Equal-size Dirichlet,0.5,44,cat__MultipleLines_No,-0.05440524906153538
+FedAvg Equal-size Dirichlet,0.5,44,cat__MultipleLines_No phone service,-0.009519651046871335
+FedAvg Equal-size Dirichlet,0.5,44,cat__MultipleLines_Yes,0.0022169135499553226
+FedAvg Equal-size Dirichlet,0.5,44,cat__InternetService_DSL,-0.09701869155128912
+FedAvg Equal-size Dirichlet,0.5,44,cat__InternetService_Fiber optic,0.11901762099487906
+FedAvg Equal-size Dirichlet,0.5,44,cat__InternetService_No,-0.0837069160020413
+FedAvg Equal-size Dirichlet,0.5,44,cat__OnlineSecurity_No,0.1184045080333335
+FedAvg Equal-size Dirichlet,0.5,44,cat__OnlineSecurity_No internet service,-0.0837069160020413
+FedAvg Equal-size Dirichlet,0.5,44,cat__OnlineSecurity_Yes,-0.09640557858974352
+FedAvg Equal-size Dirichlet,0.5,44,cat__OnlineBackup_No,0.07972812196998715
+FedAvg Equal-size Dirichlet,0.5,44,cat__OnlineBackup_No internet service,-0.0837069160020413
+FedAvg Equal-size Dirichlet,0.5,44,cat__OnlineBackup_Yes,-0.05772919252639711
+FedAvg Equal-size Dirichlet,0.5,44,cat__DeviceProtection_No,0.0671261284535356
+FedAvg Equal-size Dirichlet,0.5,44,cat__DeviceProtection_No internet service,-0.0837069160020413
+FedAvg Equal-size Dirichlet,0.5,44,cat__DeviceProtection_Yes,-0.04512719900994564
+FedAvg Equal-size Dirichlet,0.5,44,cat__TechSupport_No,0.11477029191121157
+FedAvg Equal-size Dirichlet,0.5,44,cat__TechSupport_No internet service,-0.0837069160020413
+FedAvg Equal-size Dirichlet,0.5,44,cat__TechSupport_Yes,-0.09277136246762158
+FedAvg Equal-size Dirichlet,0.5,44,cat__StreamingTV_No,0.007195636853078624
+FedAvg Equal-size Dirichlet,0.5,44,cat__StreamingTV_No internet service,-0.0837069160020413
+FedAvg Equal-size Dirichlet,0.5,44,cat__StreamingTV_Yes,0.01480329259051133
+FedAvg Equal-size Dirichlet,0.5,44,cat__StreamingMovies_No,0.00857673949186313
+FedAvg Equal-size Dirichlet,0.5,44,cat__StreamingMovies_No internet service,-0.0837069160020413
+FedAvg Equal-size Dirichlet,0.5,44,cat__StreamingMovies_Yes,0.013422189951726803
+FedAvg Equal-size Dirichlet,0.5,44,cat__Contract_Month-to-month,0.15299269679838148
+FedAvg Equal-size Dirichlet,0.5,44,cat__Contract_One year,-0.07962256280731092
+FedAvg Equal-size Dirichlet,0.5,44,cat__Contract_Two year,-0.135078120549522
+FedAvg Equal-size Dirichlet,0.5,44,cat__PaperlessBilling_No,-0.10593466821242106
+FedAvg Equal-size Dirichlet,0.5,44,cat__PaperlessBilling_Yes,0.04422668165396971
+FedAvg Equal-size Dirichlet,0.5,44,cat__PaymentMethod_Bank transfer (automatic),-0.058078462157503126
+FedAvg Equal-size Dirichlet,0.5,44,cat__PaymentMethod_Credit card (automatic),-0.06296149546266176
+FedAvg Equal-size Dirichlet,0.5,44,cat__PaymentMethod_Electronic check,0.10577082129821933
+FedAvg Equal-size Dirichlet,0.5,44,cat__PaymentMethod_Mailed check,-0.04643885023650576
+FedAvg Equal-size Dirichlet,0.5,45,num__SeniorCitizen,0.10570058251146068
+FedAvg Equal-size Dirichlet,0.5,45,num__tenure,-0.3063030862674985
+FedAvg Equal-size Dirichlet,0.5,45,num__MonthlyCharges,0.18096807749869445
+FedAvg Equal-size Dirichlet,0.5,45,num__TotalCharges,-0.16693016321638615
+FedAvg Equal-size Dirichlet,0.5,45,cat__gender_Female,-0.02580408711791429
+FedAvg Equal-size Dirichlet,0.5,45,cat__gender_Male,-0.03674699587133837
+FedAvg Equal-size Dirichlet,0.5,45,cat__Partner_No,0.025646894550448905
+FedAvg Equal-size Dirichlet,0.5,45,cat__Partner_Yes,-0.08819797753970154
+FedAvg Equal-size Dirichlet,0.5,45,cat__Dependents_No,0.025567166409194212
+FedAvg Equal-size Dirichlet,0.5,45,cat__Dependents_Yes,-0.08811824939844683
+FedAvg Equal-size Dirichlet,0.5,45,cat__PhoneService_No,-0.010154204948763979
+FedAvg Equal-size Dirichlet,0.5,45,cat__PhoneService_Yes,-0.052396878040488676
+FedAvg Equal-size Dirichlet,0.5,45,cat__MultipleLines_No,-0.055997217425235814
+FedAvg Equal-size Dirichlet,0.5,45,cat__MultipleLines_No phone service,-0.010154204948763979
+FedAvg Equal-size Dirichlet,0.5,45,cat__MultipleLines_Yes,0.003600339384747139
+FedAvg Equal-size Dirichlet,0.5,45,cat__InternetService_DSL,-0.10049315974064424
+FedAvg Equal-size Dirichlet,0.5,45,cat__InternetService_Fiber optic,0.12337521139235251
+FedAvg Equal-size Dirichlet,0.5,45,cat__InternetService_No,-0.08543313464096093
+FedAvg Equal-size Dirichlet,0.5,45,cat__OnlineSecurity_No,0.12219345066891907
+FedAvg Equal-size Dirichlet,0.5,45,cat__OnlineSecurity_No internet service,-0.08543313464096093
+FedAvg Equal-size Dirichlet,0.5,45,cat__OnlineSecurity_Yes,-0.09931139901721078
+FedAvg Equal-size Dirichlet,0.5,45,cat__OnlineBackup_No,0.08228601950120969
+FedAvg Equal-size Dirichlet,0.5,45,cat__OnlineBackup_No internet service,-0.08543313464096093
+FedAvg Equal-size Dirichlet,0.5,45,cat__OnlineBackup_Yes,-0.059403967849501374
+FedAvg Equal-size Dirichlet,0.5,45,cat__DeviceProtection_No,0.06907325285568255
+FedAvg Equal-size Dirichlet,0.5,45,cat__DeviceProtection_No internet service,-0.08543313464096093
+FedAvg Equal-size Dirichlet,0.5,45,cat__DeviceProtection_Yes,-0.046191201203974235
+FedAvg Equal-size Dirichlet,0.5,45,cat__TechSupport_No,0.11799336073645386
+FedAvg Equal-size Dirichlet,0.5,45,cat__TechSupport_No internet service,-0.08543313464096093
+FedAvg Equal-size Dirichlet,0.5,45,cat__TechSupport_Yes,-0.09511130908474566
+FedAvg Equal-size Dirichlet,0.5,45,cat__StreamingTV_No,0.0068080532980181315
+FedAvg Equal-size Dirichlet,0.5,45,cat__StreamingTV_No internet service,-0.08543313464096093
+FedAvg Equal-size Dirichlet,0.5,45,cat__StreamingTV_Yes,0.01607399835369014
+FedAvg Equal-size Dirichlet,0.5,45,cat__StreamingMovies_No,0.009067675311183781
+FedAvg Equal-size Dirichlet,0.5,45,cat__StreamingMovies_No internet service,-0.08543313464096093
+FedAvg Equal-size Dirichlet,0.5,45,cat__StreamingMovies_Yes,0.013814376340524489
+FedAvg Equal-size Dirichlet,0.5,45,cat__Contract_Month-to-month,0.15769629935201143
+FedAvg Equal-size Dirichlet,0.5,45,cat__Contract_One year,-0.08206035370027258
+FedAvg Equal-size Dirichlet,0.5,45,cat__Contract_Two year,-0.13818702864099158
+FedAvg Equal-size Dirichlet,0.5,45,cat__PaperlessBilling_No,-0.10852322152432566
+FedAvg Equal-size Dirichlet,0.5,45,cat__PaperlessBilling_Yes,0.04597213853507301
+FedAvg Equal-size Dirichlet,0.5,45,cat__PaymentMethod_Bank transfer (automatic),-0.05916555826751516
+FedAvg Equal-size Dirichlet,0.5,45,cat__PaymentMethod_Credit card (automatic),-0.0646472590298906
+FedAvg Equal-size Dirichlet,0.5,45,cat__PaymentMethod_Electronic check,0.10905905075250627
+FedAvg Equal-size Dirichlet,0.5,45,cat__PaymentMethod_Mailed check,-0.04779731644435312
+FedAvg Equal-size Dirichlet,0.5,46,num__SeniorCitizen,0.10327455855466584
+FedAvg Equal-size Dirichlet,0.5,46,num__tenure,-0.29618741259379233
+FedAvg Equal-size Dirichlet,0.5,46,num__MonthlyCharges,0.17579651312260436
+FedAvg Equal-size Dirichlet,0.5,46,num__TotalCharges,-0.1606603574566199
+FedAvg Equal-size Dirichlet,0.5,46,cat__gender_Female,-0.02502366223666179
+FedAvg Equal-size Dirichlet,0.5,46,cat__gender_Male,-0.036430615687133926
+FedAvg Equal-size Dirichlet,0.5,46,cat__Partner_No,0.023707268829257614
+FedAvg Equal-size Dirichlet,0.5,46,cat__Partner_Yes,-0.08516154675305332
+FedAvg Equal-size Dirichlet,0.5,46,cat__Dependents_No,0.024423213107713976
+FedAvg Equal-size Dirichlet,0.5,46,cat__Dependents_Yes,-0.08587749103150966
+FedAvg Equal-size Dirichlet,0.5,46,cat__PhoneService_No,-0.009909074438572802
+FedAvg Equal-size Dirichlet,0.5,46,cat__PhoneService_Yes,-0.051545203485222915
+FedAvg Equal-size Dirichlet,0.5,46,cat__MultipleLines_No,-0.055264763410815314
+FedAvg Equal-size Dirichlet,0.5,46,cat__MultipleLines_No phone service,-0.009909074438572802
+FedAvg Equal-size Dirichlet,0.5,46,cat__MultipleLines_Yes,0.003719559925592444
+FedAvg Equal-size Dirichlet,0.5,46,cat__InternetService_DSL,-0.09637297570310058
+FedAvg Equal-size Dirichlet,0.5,46,cat__InternetService_Fiber optic,0.11840317348144923
+FedAvg Equal-size Dirichlet,0.5,46,cat__InternetService_No,-0.08348447570214432
+FedAvg Equal-size Dirichlet,0.5,46,cat__OnlineSecurity_No,0.11797333077241202
+FedAvg Equal-size Dirichlet,0.5,46,cat__OnlineSecurity_No internet service,-0.08348447570214432
+FedAvg Equal-size Dirichlet,0.5,46,cat__OnlineSecurity_Yes,-0.09594313299406342
+FedAvg Equal-size Dirichlet,0.5,46,cat__OnlineBackup_No,0.07944256161786581
+FedAvg Equal-size Dirichlet,0.5,46,cat__OnlineBackup_No internet service,-0.08348447570214432
+FedAvg Equal-size Dirichlet,0.5,46,cat__OnlineBackup_Yes,-0.057412363839517165
+FedAvg Equal-size Dirichlet,0.5,46,cat__DeviceProtection_No,0.06617736255168277
+FedAvg Equal-size Dirichlet,0.5,46,cat__DeviceProtection_No internet service,-0.08348447570214432
+FedAvg Equal-size Dirichlet,0.5,46,cat__DeviceProtection_Yes,-0.044147164773334115
+FedAvg Equal-size Dirichlet,0.5,46,cat__TechSupport_No,0.11312743874984346
+FedAvg Equal-size Dirichlet,0.5,46,cat__TechSupport_No internet service,-0.08348447570214432
+FedAvg Equal-size Dirichlet,0.5,46,cat__TechSupport_Yes,-0.09109724097149477
+FedAvg Equal-size Dirichlet,0.5,46,cat__StreamingTV_No,0.00644007649315423
+FedAvg Equal-size Dirichlet,0.5,46,cat__StreamingTV_No internet service,-0.08348447570214432
+FedAvg Equal-size Dirichlet,0.5,46,cat__StreamingTV_Yes,0.015590121285194398
+FedAvg Equal-size Dirichlet,0.5,46,cat__StreamingMovies_No,0.009053858655197911
+FedAvg Equal-size Dirichlet,0.5,46,cat__StreamingMovies_No internet service,-0.08348447570214432
+FedAvg Equal-size Dirichlet,0.5,46,cat__StreamingMovies_Yes,0.012976339123150712
+FedAvg Equal-size Dirichlet,0.5,46,cat__Contract_Month-to-month,0.15218319053290597
+FedAvg Equal-size Dirichlet,0.5,46,cat__Contract_One year,-0.07906892041140297
+FedAvg Equal-size Dirichlet,0.5,46,cat__Contract_Two year,-0.13456854804529866
+FedAvg Equal-size Dirichlet,0.5,46,cat__PaperlessBilling_No,-0.10553123000772541
+FedAvg Equal-size Dirichlet,0.5,46,cat__PaperlessBilling_Yes,0.044076952083929706
+FedAvg Equal-size Dirichlet,0.5,46,cat__PaymentMethod_Bank transfer (automatic),-0.05748798343747244
+FedAvg Equal-size Dirichlet,0.5,46,cat__PaymentMethod_Credit card (automatic),-0.06268662974313398
+FedAvg Equal-size Dirichlet,0.5,46,cat__PaymentMethod_Electronic check,0.10574138937724141
+FedAvg Equal-size Dirichlet,0.5,46,cat__PaymentMethod_Mailed check,-0.0470210541204307
+FedAvg Equal-size Dirichlet,0.1,42,num__SeniorCitizen,0.1038926544335854
+FedAvg Equal-size Dirichlet,0.1,42,num__tenure,-0.29789763932514485
+FedAvg Equal-size Dirichlet,0.1,42,num__MonthlyCharges,0.17563904125287608
+FedAvg Equal-size Dirichlet,0.1,42,num__TotalCharges,-0.1623094582821028
+FedAvg Equal-size Dirichlet,0.1,42,cat__gender_Female,-0.025586915020731186
+FedAvg Equal-size Dirichlet,0.1,42,cat__gender_Male,-0.03608765563541638
+FedAvg Equal-size Dirichlet,0.1,42,cat__Partner_No,0.02428446735788065
+FedAvg Equal-size Dirichlet,0.1,42,cat__Partner_Yes,-0.08595903801402825
+FedAvg Equal-size Dirichlet,0.1,42,cat__Dependents_No,0.02455124965429995
+FedAvg Equal-size Dirichlet,0.1,42,cat__Dependents_Yes,-0.08622582031044757
+FedAvg Equal-size Dirichlet,0.1,42,cat__PhoneService_No,-0.009766323979578865
+FedAvg Equal-size Dirichlet,0.1,42,cat__PhoneService_Yes,-0.05190824667656872
+FedAvg Equal-size Dirichlet,0.1,42,cat__MultipleLines_No,-0.0547837047840276
+FedAvg Equal-size Dirichlet,0.1,42,cat__MultipleLines_No phone service,-0.009766323979578865
+FedAvg Equal-size Dirichlet,0.1,42,cat__MultipleLines_Yes,0.002875458107458868
+FedAvg Equal-size Dirichlet,0.1,42,cat__InternetService_DSL,-0.09697503144093043
+FedAvg Equal-size Dirichlet,0.1,42,cat__InternetService_Fiber optic,0.11879534139554943
+FedAvg Equal-size Dirichlet,0.1,42,cat__InternetService_No,-0.08349488061076658
+FedAvg Equal-size Dirichlet,0.1,42,cat__OnlineSecurity_No,0.11848908904317688
+FedAvg Equal-size Dirichlet,0.1,42,cat__OnlineSecurity_No internet service,-0.08349488061076658
+FedAvg Equal-size Dirichlet,0.1,42,cat__OnlineSecurity_Yes,-0.09666877908855795
+FedAvg Equal-size Dirichlet,0.1,42,cat__OnlineBackup_No,0.08074684875172086
+FedAvg Equal-size Dirichlet,0.1,42,cat__OnlineBackup_No internet service,-0.08349488061076658
+FedAvg Equal-size Dirichlet,0.1,42,cat__OnlineBackup_Yes,-0.058926538797101885
+FedAvg Equal-size Dirichlet,0.1,42,cat__DeviceProtection_No,0.06616313563455949
+FedAvg Equal-size Dirichlet,0.1,42,cat__DeviceProtection_No internet service,-0.08349488061076658
+FedAvg Equal-size Dirichlet,0.1,42,cat__DeviceProtection_Yes,-0.044342825679940495
+FedAvg Equal-size Dirichlet,0.1,42,cat__TechSupport_No,0.1135464835085786
+FedAvg Equal-size Dirichlet,0.1,42,cat__TechSupport_No internet service,-0.08349488061076658
+FedAvg Equal-size Dirichlet,0.1,42,cat__TechSupport_Yes,-0.09172617355395962
+FedAvg Equal-size Dirichlet,0.1,42,cat__StreamingTV_No,0.005978850457117176
+FedAvg Equal-size Dirichlet,0.1,42,cat__StreamingTV_No internet service,-0.08349488061076658
+FedAvg Equal-size Dirichlet,0.1,42,cat__StreamingTV_Yes,0.015841459497501792
+FedAvg Equal-size Dirichlet,0.1,42,cat__StreamingMovies_No,0.008966822060760134
+FedAvg Equal-size Dirichlet,0.1,42,cat__StreamingMovies_No internet service,-0.08349488061076658
+FedAvg Equal-size Dirichlet,0.1,42,cat__StreamingMovies_Yes,0.012853487893858822
+FedAvg Equal-size Dirichlet,0.1,42,cat__Contract_Month-to-month,0.15247731245293905
+FedAvg Equal-size Dirichlet,0.1,42,cat__Contract_One year,-0.07919133923514503
+FedAvg Equal-size Dirichlet,0.1,42,cat__Contract_Two year,-0.13496054387394157
+FedAvg Equal-size Dirichlet,0.1,42,cat__PaperlessBilling_No,-0.10607300934851141
+FedAvg Equal-size Dirichlet,0.1,42,cat__PaperlessBilling_Yes,0.04439843869236377
+FedAvg Equal-size Dirichlet,0.1,42,cat__PaymentMethod_Bank transfer (automatic),-0.05800254002479219
+FedAvg Equal-size Dirichlet,0.1,42,cat__PaymentMethod_Credit card (automatic),-0.06275848504720083
+FedAvg Equal-size Dirichlet,0.1,42,cat__PaymentMethod_Electronic check,0.10533679722676047
+FedAvg Equal-size Dirichlet,0.1,42,cat__PaymentMethod_Mailed check,-0.046250342810915064
+FedAvg Equal-size Dirichlet,0.1,43,num__SeniorCitizen,0.10412984377973107
+FedAvg Equal-size Dirichlet,0.1,43,num__tenure,-0.29664650228171563
+FedAvg Equal-size Dirichlet,0.1,43,num__MonthlyCharges,0.17639878052417865
+FedAvg Equal-size Dirichlet,0.1,43,num__TotalCharges,-0.1611550151200892
+FedAvg Equal-size Dirichlet,0.1,43,cat__gender_Female,-0.02532866351054861
+FedAvg Equal-size Dirichlet,0.1,43,cat__gender_Male,-0.03646183325180601
+FedAvg Equal-size Dirichlet,0.1,43,cat__Partner_No,0.024384852451425278
+FedAvg Equal-size Dirichlet,0.1,43,cat__Partner_Yes,-0.08617534921377992
+FedAvg Equal-size Dirichlet,0.1,43,cat__Dependents_No,0.0247656675036363
+FedAvg Equal-size Dirichlet,0.1,43,cat__Dependents_Yes,-0.0865561642659909
+FedAvg Equal-size Dirichlet,0.1,43,cat__PhoneService_No,-0.010079701103120618
+FedAvg Equal-size Dirichlet,0.1,43,cat__PhoneService_Yes,-0.05171079565923403
+FedAvg Equal-size Dirichlet,0.1,43,cat__MultipleLines_No,-0.055020725959920906
+FedAvg Equal-size Dirichlet,0.1,43,cat__MultipleLines_No phone service,-0.010079701103120618
+FedAvg Equal-size Dirichlet,0.1,43,cat__MultipleLines_Yes,0.0033099303006868586
+FedAvg Equal-size Dirichlet,0.1,43,cat__InternetService_DSL,-0.09610300958672476
+FedAvg Equal-size Dirichlet,0.1,43,cat__InternetService_Fiber optic,0.11844992351666254
+FedAvg Equal-size Dirichlet,0.1,43,cat__InternetService_No,-0.08413741069229246
+FedAvg Equal-size Dirichlet,0.1,43,cat__OnlineSecurity_No,0.11901991416182135
+FedAvg Equal-size Dirichlet,0.1,43,cat__OnlineSecurity_No internet service,-0.08413741069229246
+FedAvg Equal-size Dirichlet,0.1,43,cat__OnlineSecurity_Yes,-0.09667300023188356
+FedAvg Equal-size Dirichlet,0.1,43,cat__OnlineBackup_No,0.08019287744627868
+FedAvg Equal-size Dirichlet,0.1,43,cat__OnlineBackup_No internet service,-0.08413741069229246
+FedAvg Equal-size Dirichlet,0.1,43,cat__OnlineBackup_Yes,-0.05784596351634091
+FedAvg Equal-size Dirichlet,0.1,43,cat__DeviceProtection_No,0.0670143741862738
+FedAvg Equal-size Dirichlet,0.1,43,cat__DeviceProtection_No internet service,-0.08413741069229246
+FedAvg Equal-size Dirichlet,0.1,43,cat__DeviceProtection_Yes,-0.04466746025633607
+FedAvg Equal-size Dirichlet,0.1,43,cat__TechSupport_No,0.1143237204848349
+FedAvg Equal-size Dirichlet,0.1,43,cat__TechSupport_No internet service,-0.08413741069229246
+FedAvg Equal-size Dirichlet,0.1,43,cat__TechSupport_Yes,-0.09197680655489711
+FedAvg Equal-size Dirichlet,0.1,43,cat__StreamingTV_No,0.0067323615831059065
+FedAvg Equal-size Dirichlet,0.1,43,cat__StreamingTV_No internet service,-0.08413741069229246
+FedAvg Equal-size Dirichlet,0.1,43,cat__StreamingTV_Yes,0.015614552346831852
+FedAvg Equal-size Dirichlet,0.1,43,cat__StreamingMovies_No,0.00887407605911927
+FedAvg Equal-size Dirichlet,0.1,43,cat__StreamingMovies_No internet service,-0.08413741069229246
+FedAvg Equal-size Dirichlet,0.1,43,cat__StreamingMovies_Yes,0.013472837870818507
+FedAvg Equal-size Dirichlet,0.1,43,cat__Contract_Month-to-month,0.15273133146813783
+FedAvg Equal-size Dirichlet,0.1,43,cat__Contract_One year,-0.07973608747251075
+FedAvg Equal-size Dirichlet,0.1,43,cat__Contract_Two year,-0.1347857407579817
+FedAvg Equal-size Dirichlet,0.1,43,cat__PaperlessBilling_No,-0.10591877502392938
+FedAvg Equal-size Dirichlet,0.1,43,cat__PaperlessBilling_Yes,0.04412827826157473
+FedAvg Equal-size Dirichlet,0.1,43,cat__PaymentMethod_Bank transfer (automatic),-0.05739890104965748
+FedAvg Equal-size Dirichlet,0.1,43,cat__PaymentMethod_Credit card (automatic),-0.06352058844008142
+FedAvg Equal-size Dirichlet,0.1,43,cat__PaymentMethod_Electronic check,0.10609841370378449
+FedAvg Equal-size Dirichlet,0.1,43,cat__PaymentMethod_Mailed check,-0.04696942097640028
+FedAvg Equal-size Dirichlet,0.1,44,num__SeniorCitizen,0.10435476857371866
+FedAvg Equal-size Dirichlet,0.1,44,num__tenure,-0.2973786201356397
+FedAvg Equal-size Dirichlet,0.1,44,num__MonthlyCharges,0.17548510216629568
+FedAvg Equal-size Dirichlet,0.1,44,num__TotalCharges,-0.16124126732876878
+FedAvg Equal-size Dirichlet,0.1,44,cat__gender_Female,-0.025364618964121042
+FedAvg Equal-size Dirichlet,0.1,44,cat__gender_Male,-0.036330749637658165
+FedAvg Equal-size Dirichlet,0.1,44,cat__Partner_No,0.02430532290859639
+FedAvg Equal-size Dirichlet,0.1,44,cat__Partner_Yes,-0.08600069151037558
+FedAvg Equal-size Dirichlet,0.1,44,cat__Dependents_No,0.02448424786882804
+FedAvg Equal-size Dirichlet,0.1,44,cat__Dependents_Yes,-0.08617961647060722
+FedAvg Equal-size Dirichlet,0.1,44,cat__PhoneService_No,-0.009506487624704164
+FedAvg Equal-size Dirichlet,0.1,44,cat__PhoneService_Yes,-0.052188880977075046
+FedAvg Equal-size Dirichlet,0.1,44,cat__MultipleLines_No,-0.05455860651673502
+FedAvg Equal-size Dirichlet,0.1,44,cat__MultipleLines_No phone service,-0.009506487624704164
+FedAvg Equal-size Dirichlet,0.1,44,cat__MultipleLines_Yes,0.0023697255396600073
+FedAvg Equal-size Dirichlet,0.1,44,cat__InternetService_DSL,-0.096914289127635
+FedAvg Equal-size Dirichlet,0.1,44,cat__InternetService_Fiber optic,0.11892491665064225
+FedAvg Equal-size Dirichlet,0.1,44,cat__InternetService_No,-0.08370599612478642
+FedAvg Equal-size Dirichlet,0.1,44,cat__OnlineSecurity_No,0.11839496405186799
+FedAvg Equal-size Dirichlet,0.1,44,cat__OnlineSecurity_No internet service,-0.08370599612478642
+FedAvg Equal-size Dirichlet,0.1,44,cat__OnlineSecurity_Yes,-0.09638433652886076
+FedAvg Equal-size Dirichlet,0.1,44,cat__OnlineBackup_No,0.0796500739972858
+FedAvg Equal-size Dirichlet,0.1,44,cat__OnlineBackup_No internet service,-0.08370599612478642
+FedAvg Equal-size Dirichlet,0.1,44,cat__OnlineBackup_Yes,-0.057639446474278544
+FedAvg Equal-size Dirichlet,0.1,44,cat__DeviceProtection_No,0.06713559922590301
+FedAvg Equal-size Dirichlet,0.1,44,cat__DeviceProtection_No internet service,-0.08370599612478642
+FedAvg Equal-size Dirichlet,0.1,44,cat__DeviceProtection_Yes,-0.04512497170289576
+FedAvg Equal-size Dirichlet,0.1,44,cat__TechSupport_No,0.11492278478102395
+FedAvg Equal-size Dirichlet,0.1,44,cat__TechSupport_No internet service,-0.08370599612478642
+FedAvg Equal-size Dirichlet,0.1,44,cat__TechSupport_Yes,-0.09291215725801669
+FedAvg Equal-size Dirichlet,0.1,44,cat__StreamingTV_No,0.007116307137447988
+FedAvg Equal-size Dirichlet,0.1,44,cat__StreamingTV_No internet service,-0.08370599612478642
+FedAvg Equal-size Dirichlet,0.1,44,cat__StreamingTV_Yes,0.014894320385559262
+FedAvg Equal-size Dirichlet,0.1,44,cat__StreamingMovies_No,0.00849499808943918
+FedAvg Equal-size Dirichlet,0.1,44,cat__StreamingMovies_No internet service,-0.08370599612478642
+FedAvg Equal-size Dirichlet,0.1,44,cat__StreamingMovies_Yes,0.013515629433568077
+FedAvg Equal-size Dirichlet,0.1,44,cat__Contract_Month-to-month,0.1528928556292677
+FedAvg Equal-size Dirichlet,0.1,44,cat__Contract_One year,-0.07963189392020789
+FedAvg Equal-size Dirichlet,0.1,44,cat__Contract_Two year,-0.13495633031083892
+FedAvg Equal-size Dirichlet,0.1,44,cat__PaperlessBilling_No,-0.10587323659753232
+FedAvg Equal-size Dirichlet,0.1,44,cat__PaperlessBilling_Yes,0.04417786799575315
+FedAvg Equal-size Dirichlet,0.1,44,cat__PaymentMethod_Bank transfer (automatic),-0.05789700959019801
+FedAvg Equal-size Dirichlet,0.1,44,cat__PaymentMethod_Credit card (automatic),-0.06316189909924999
+FedAvg Equal-size Dirichlet,0.1,44,cat__PaymentMethod_Electronic check,0.10578750714627538
+FedAvg Equal-size Dirichlet,0.1,44,cat__PaymentMethod_Mailed check,-0.046423967058606574
+FedAvg Equal-size Dirichlet,0.1,45,num__SeniorCitizen,0.10134356522691236
+FedAvg Equal-size Dirichlet,0.1,45,num__tenure,-0.2957573379189552
+FedAvg Equal-size Dirichlet,0.1,45,num__MonthlyCharges,0.1748947498776385
+FedAvg Equal-size Dirichlet,0.1,45,num__TotalCharges,-0.16097740549762704
+FedAvg Equal-size Dirichlet,0.1,45,cat__gender_Female,-0.025646356834085202
+FedAvg Equal-size Dirichlet,0.1,45,cat__gender_Male,-0.03584268795231548
+FedAvg Equal-size Dirichlet,0.1,45,cat__Partner_No,0.024584782114411317
+FedAvg Equal-size Dirichlet,0.1,45,cat__Partner_Yes,-0.08607382690081201
+FedAvg Equal-size Dirichlet,0.1,45,cat__Dependents_No,0.025103136630127296
+FedAvg Equal-size Dirichlet,0.1,45,cat__Dependents_Yes,-0.08659218141652801
+FedAvg Equal-size Dirichlet,0.1,45,cat__PhoneService_No,-0.01013251970560489
+FedAvg Equal-size Dirichlet,0.1,45,cat__PhoneService_Yes,-0.05135652508079582
+FedAvg Equal-size Dirichlet,0.1,45,cat__MultipleLines_No,-0.05434226009744643
+FedAvg Equal-size Dirichlet,0.1,45,cat__MultipleLines_No phone service,-0.01013251970560489
+FedAvg Equal-size Dirichlet,0.1,45,cat__MultipleLines_Yes,0.002985735016650623
+FedAvg Equal-size Dirichlet,0.1,45,cat__InternetService_DSL,-0.09570963296815946
+FedAvg Equal-size Dirichlet,0.1,45,cat__InternetService_Fiber optic,0.11766024396024913
+FedAvg Equal-size Dirichlet,0.1,45,cat__InternetService_No,-0.08343965577849036
+FedAvg Equal-size Dirichlet,0.1,45,cat__OnlineSecurity_No,0.11713247178773638
+FedAvg Equal-size Dirichlet,0.1,45,cat__OnlineSecurity_No internet service,-0.08343965577849036
+FedAvg Equal-size Dirichlet,0.1,45,cat__OnlineSecurity_Yes,-0.09518186079564678
+FedAvg Equal-size Dirichlet,0.1,45,cat__OnlineBackup_No,0.0791178416028054
+FedAvg Equal-size Dirichlet,0.1,45,cat__OnlineBackup_No internet service,-0.08343965577849036
+FedAvg Equal-size Dirichlet,0.1,45,cat__OnlineBackup_Yes,-0.05716723061071583
+FedAvg Equal-size Dirichlet,0.1,45,cat__DeviceProtection_No,0.0671143247632981
+FedAvg Equal-size Dirichlet,0.1,45,cat__DeviceProtection_No internet service,-0.08343965577849036
+FedAvg Equal-size Dirichlet,0.1,45,cat__DeviceProtection_Yes,-0.04516371377120849
+FedAvg Equal-size Dirichlet,0.1,45,cat__TechSupport_No,0.11386268212286219
+FedAvg Equal-size Dirichlet,0.1,45,cat__TechSupport_No internet service,-0.08343965577849036
+FedAvg Equal-size Dirichlet,0.1,45,cat__TechSupport_Yes,-0.09191207113077256
+FedAvg Equal-size Dirichlet,0.1,45,cat__StreamingTV_No,0.007230165220233893
+FedAvg Equal-size Dirichlet,0.1,45,cat__StreamingTV_No internet service,-0.08343965577849036
+FedAvg Equal-size Dirichlet,0.1,45,cat__StreamingTV_Yes,0.014720445771855705
+FedAvg Equal-size Dirichlet,0.1,45,cat__StreamingMovies_No,0.008771587380681328
+FedAvg Equal-size Dirichlet,0.1,45,cat__StreamingMovies_No internet service,-0.08343965577849036
+FedAvg Equal-size Dirichlet,0.1,45,cat__StreamingMovies_Yes,0.013179023611408297
+FedAvg Equal-size Dirichlet,0.1,45,cat__Contract_Month-to-month,0.15215396536731798
+FedAvg Equal-size Dirichlet,0.1,45,cat__Contract_One year,-0.07959629351568934
+FedAvg Equal-size Dirichlet,0.1,45,cat__Contract_Two year,-0.13404671663802925
+FedAvg Equal-size Dirichlet,0.1,45,cat__PaperlessBilling_No,-0.1055971033133891
+FedAvg Equal-size Dirichlet,0.1,45,cat__PaperlessBilling_Yes,0.044108058526988424
+FedAvg Equal-size Dirichlet,0.1,45,cat__PaymentMethod_Bank transfer (automatic),-0.05697617016651627
+FedAvg Equal-size Dirichlet,0.1,45,cat__PaymentMethod_Credit card (automatic),-0.06317500348847895
+FedAvg Equal-size Dirichlet,0.1,45,cat__PaymentMethod_Electronic check,0.10485152645759185
+FedAvg Equal-size Dirichlet,0.1,45,cat__PaymentMethod_Mailed check,-0.04618939758899734
+FedAvg Equal-size Dirichlet,0.1,46,num__SeniorCitizen,0.09961781302048803
+FedAvg Equal-size Dirichlet,0.1,46,num__tenure,-0.2912164048081663
+FedAvg Equal-size Dirichlet,0.1,46,num__MonthlyCharges,0.17241344469619177
+FedAvg Equal-size Dirichlet,0.1,46,num__TotalCharges,-0.15744302366567353
+FedAvg Equal-size Dirichlet,0.1,46,cat__gender_Female,-0.0253902087578017
+FedAvg Equal-size Dirichlet,0.1,46,cat__gender_Male,-0.035312187194503665
+FedAvg Equal-size Dirichlet,0.1,46,cat__Partner_No,0.022982342871510686
+FedAvg Equal-size Dirichlet,0.1,46,cat__Partner_Yes,-0.08368473882381607
+FedAvg Equal-size Dirichlet,0.1,46,cat__Dependents_No,0.02405867394772053
+FedAvg Equal-size Dirichlet,0.1,46,cat__Dependents_Yes,-0.08476106990002587
+FedAvg Equal-size Dirichlet,0.1,46,cat__PhoneService_No,-0.009913452496967103
+FedAvg Equal-size Dirichlet,0.1,46,cat__PhoneService_Yes,-0.050788943455338305
+FedAvg Equal-size Dirichlet,0.1,46,cat__MultipleLines_No,-0.05334262224334208
+FedAvg Equal-size Dirichlet,0.1,46,cat__MultipleLines_No phone service,-0.009913452496967103
+FedAvg Equal-size Dirichlet,0.1,46,cat__MultipleLines_Yes,0.0025536787880038516
+FedAvg Equal-size Dirichlet,0.1,46,cat__InternetService_DSL,-0.09363412563341475
+FedAvg Equal-size Dirichlet,0.1,46,cat__InternetService_Fiber optic,0.11566752749455907
+FedAvg Equal-size Dirichlet,0.1,46,cat__InternetService_No,-0.08273579781344971
+FedAvg Equal-size Dirichlet,0.1,46,cat__OnlineSecurity_No,0.1166384137480343
+FedAvg Equal-size Dirichlet,0.1,46,cat__OnlineSecurity_No internet service,-0.08273579781344971
+FedAvg Equal-size Dirichlet,0.1,46,cat__OnlineSecurity_Yes,-0.09460501188688997
+FedAvg Equal-size Dirichlet,0.1,46,cat__OnlineBackup_No,0.07850475069153907
+FedAvg Equal-size Dirichlet,0.1,46,cat__OnlineBackup_No internet service,-0.08273579781344971
+FedAvg Equal-size Dirichlet,0.1,46,cat__OnlineBackup_Yes,-0.05647134883039471
+FedAvg Equal-size Dirichlet,0.1,46,cat__DeviceProtection_No,0.066061106322274
+FedAvg Equal-size Dirichlet,0.1,46,cat__DeviceProtection_No internet service,-0.08273579781344971
+FedAvg Equal-size Dirichlet,0.1,46,cat__DeviceProtection_Yes,-0.044027704461129594
+FedAvg Equal-size Dirichlet,0.1,46,cat__TechSupport_No,0.11196443277998497
+FedAvg Equal-size Dirichlet,0.1,46,cat__TechSupport_No internet service,-0.08273579781344971
+FedAvg Equal-size Dirichlet,0.1,46,cat__TechSupport_Yes,-0.08993103091884062
+FedAvg Equal-size Dirichlet,0.1,46,cat__StreamingTV_No,0.007658435986005121
+FedAvg Equal-size Dirichlet,0.1,46,cat__StreamingTV_No internet service,-0.08273579781344971
+FedAvg Equal-size Dirichlet,0.1,46,cat__StreamingTV_Yes,0.014374965875139227
+FedAvg Equal-size Dirichlet,0.1,46,cat__StreamingMovies_No,0.009122018174084666
+FedAvg Equal-size Dirichlet,0.1,46,cat__StreamingMovies_No internet service,-0.08273579781344971
+FedAvg Equal-size Dirichlet,0.1,46,cat__StreamingMovies_Yes,0.01291138368705961
+FedAvg Equal-size Dirichlet,0.1,46,cat__Contract_Month-to-month,0.14965607889944915
+FedAvg Equal-size Dirichlet,0.1,46,cat__Contract_One year,-0.07790885016173028
+FedAvg Equal-size Dirichlet,0.1,46,cat__Contract_Two year,-0.13244962469002414
+FedAvg Equal-size Dirichlet,0.1,46,cat__PaperlessBilling_No,-0.10326163791101298
+FedAvg Equal-size Dirichlet,0.1,46,cat__PaperlessBilling_Yes,0.04255924195870759
+FedAvg Equal-size Dirichlet,0.1,46,cat__PaymentMethod_Bank transfer (automatic),-0.056310363504495885
+FedAvg Equal-size Dirichlet,0.1,46,cat__PaymentMethod_Credit card (automatic),-0.06169024630689458
+FedAvg Equal-size Dirichlet,0.1,46,cat__PaymentMethod_Electronic check,0.10280139673999901
+FedAvg Equal-size Dirichlet,0.1,46,cat__PaymentMethod_Mailed check,-0.04550318288091388

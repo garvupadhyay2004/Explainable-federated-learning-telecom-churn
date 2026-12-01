@@ -1,0 +1,56 @@
+{
+  "experiment": "D - controlled FedAvg convergence study",
+  "experiment_schema_version": "D-v5",
+  "preprocessing_signature": "drop_duplicates; map_Churn_YesNo; drop_customerID; numeric_TotalCharges; stratified_80_20_then_80_20; train_fit_median_imputer_standard_scaler_onehot_ignore",
+  "alphas": [
+    10.0,
+    1.0,
+    0.5,
+    0.1
+  ],
+  "seeds": [
+    42,
+    43,
+    44,
+    45,
+    46
+  ],
+  "clients": 3,
+  "configs": [
+    {
+      "config": "R12_E3",
+      "rounds": 12,
+      "local_epochs": 3
+    },
+    {
+      "config": "R50_E3",
+      "rounds": 50,
+      "local_epochs": 3
+    },
+    {
+      "config": "R100_E3",
+      "rounds": 100,
+      "local_epochs": 3
+    },
+    {
+      "config": "R50_E1",
+      "rounds": 50,
+      "local_epochs": 1
+    },
+    {
+      "config": "R50_E5",
+      "rounds": 50,
+      "local_epochs": 5
+    }
+  ],
+  "planned_fedavg_runs": 100,
+  "learning_rate": 0.08,
+  "l2_strength": 0.001,
+  "test_set_used": false,
+  "notes": [
+    "Full-batch local gradient descent; local_epochs counts full local-data gradient steps.",
+    "E=1 FedAvg should match one global full-batch gradient step per communication round.",
+    "Centralized preprocessing and class-weight calculation are retained from Experiment B.",
+    "A simulated-client experiment; no differential privacy or secure aggregation is implemented."
+  ]
+}

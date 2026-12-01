@@ -1,0 +1,3 @@
+threshold,accuracy,precision,recall,f1,roc_auc,model,threshold_type,alpha,seed,validation_selected_threshold
+0.5,0.7423704755145494,0.5094664371772806,0.7914438502673797,0.6198952879581152,0.8417473972461184,Centralized Logistic Regression,fixed_0.50,,42,0.64
+0.64,0.7750177430801988,0.5643340857787811,0.6684491978609626,0.6119951040391677,0.8417473972461184,Centralized Logistic Regression,validation_tuned,,42,0.64
